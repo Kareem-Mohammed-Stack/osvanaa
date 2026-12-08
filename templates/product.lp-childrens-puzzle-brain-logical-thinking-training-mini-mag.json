@@ -1,0 +1,626 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "breadcrumbs_mhcn3t": {
+          "type": "breadcrumbs",
+          "settings": {
+            "title_home": "Home",
+            "padding_top": 0,
+            "padding_top_mb": 0,
+            "padding_bottom": 0,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "description_7rxnqF": {
+          "type": "description",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 20,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#d10000",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#575548",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": false,
+            "shipping_hide": false,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "color",
+            "optionName": "Color",
+            "swatchStyle": "round",
+            "swatchSize": 30,
+            "swatchHeight": 30,
+            "size_trigger": "pl-no-size-chart",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {
+            "enable_quantity_discounts": false,
+            "headline": "BUNDLE & SAVE",
+            "txt_size_head_qb": 18,
+            "sub_headline": "This offer is for limited time only",
+            "txt_size_subhead_qb": 12,
+            "background_top_qb": "#ffffff",
+            "background_top_text_qb": "#212121",
+            "background_qb": "#ffffff",
+            "border_qb": "#000000",
+            "check_bg_qb": "#e9ecef",
+            "check_border_qb": "#000000",
+            "check_dot": "#000000",
+            "hover_bg_qb": "#ffffff",
+            "hover_border_qb": "#000000",
+            "badge_qb": "#000000",
+            "badge_qb_text": "#ffffff",
+            "compare_price": "#000000",
+            "qb_border_wd": 2,
+            "qb_border": 4,
+            "padding_top": 20,
+            "padding_bottom": 20,
+            "preselected": "option_1",
+            "display_badge": "none",
+            "badge_text": "Most Popular",
+            "option_1_quantity": 1,
+            "option_1_label": "",
+            "option_1_benefit": "",
+            "option_1_caption": "You save [amount]",
+            "option_1_discount_type": "none",
+            "option_1_percentage_off": 0,
+            "option_1_fixed_amount_off": "0",
+            "option_2_quantity": 2,
+            "option_2_label": "",
+            "option_2_benefit": "",
+            "option_2_caption": "Only [item_price] per Item",
+            "option_2_discount_type": "none",
+            "option_2_percentage_off": 0,
+            "option_2_fixed_amount_off": "0",
+            "option_3_quantity": 3,
+            "option_3_label": "",
+            "option_3_benefit": "",
+            "option_3_caption": "You save [amount]",
+            "option_3_discount_type": "none",
+            "option_3_percentage_off": 0,
+            "option_3_fixed_amount_off": "0",
+            "option_4_quantity": 4,
+            "option_4_label": "",
+            "option_4_benefit": "",
+            "option_4_caption": "You save [amount]",
+            "option_4_discount_type": "none",
+            "option_4_percentage_off": 0,
+            "option_4_fixed_amount_off": "0"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#dad1bd",
+            "lm_main_button_gr": "",
+            "lm_main_text": "#575548",
+            "lm_button_animation": "soft",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "auto_tabs_epeaKh": {
+          "type": "auto_tabs",
+          "disabled": true,
+          "settings": {
+            "tabs_color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+            "compact": false,
+            "auto_tab_heading": 13,
+            "padding_top": 16,
+            "padding_bottom": 16
+          }
+        },
+        "ad4a2bc2-8dd2-4105-9923-5bd7d66f77f3": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "background-1",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING GLOBALLY</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>Reply Within 24 Hours</strong>"
+          }
+        },
+        "collapsible_description_wCwPnq": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "eb02bfdc-836f-40fa-bc36-a93ccbb6f998": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.<br/><a href=\"mailto:info@ebin-stores.com\">info@ebin-stores.com</a></p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_myYwqV": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "d3e392fa-572e-4895-a7d3-dd12277627ff": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. Return within 14 days.</p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "9 pocket-size puzzle designs",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'puzzle|9 puzzle designs to choose from;;clock|About 50 minutes of play;;move|Pocket-sized for on-the-go play;;smile|2-player game, junior difficulty' %}"
+          }
+        }
+      },
+      "block_order": [
+        "breadcrumbs_mhcn3t",
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "description_7rxnqF",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "auto_tabs_epeaKh",
+        "ad4a2bc2-8dd2-4105-9923-5bd7d66f77f3",
+        "collapsible_description_wCwPnq",
+        "eb02bfdc-836f-40fa-bc36-a93ccbb6f998",
+        "collapsible_tab_myYwqV",
+        "d3e392fa-572e-4895-a7d3-dd12277627ff"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": false,
+        "color_scheme": "",
+        "show_container": true,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#e5e5e5",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": true,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#e5e5e5",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "inverse",
+        "eyebrow": "Magic bead logic puzzles",
+        "heading": "Small boxes, big thinking: bead puzzles you can carry anywhere",
+        "text": "Each set is a compact logic puzzle with colorful pieces, from magic beads to arrows, XO patterns and cylinder bars. Choose the design that matches your puzzler.",
+        "cta_label": "Choose your puzzle",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Several open black and white puzzle cases filled with colorful beads, arrows and bar-shaped pieces beside a booklet"
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "9",
+            "label": "designs"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "~50 min",
+            "label": "play time"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "2",
+            "label": "players"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_features": {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "rows",
+        "columns": "2",
+        "color_scheme": "background-1",
+        "eyebrow": "Thinking time",
+        "heading": "Why a pocket puzzle is a good table game"
+      },
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "puzzle",
+            "title": "Logic and problem solving",
+            "text": "Designed to build logical thinking and problem-solving skills through puzzle play."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Hands-on play",
+            "text": "Promotes hand-eye coordination and sensory development."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Play together",
+            "text": "The game is set for two players, which invites shared play."
+          }
+        },
+        "feature_4": {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Durable plastic",
+            "text": "Made of durable, non-toxic plastic, according to the manufacturer."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3",
+        "feature_4"
+      ]
+    },
+    "pl_03_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-1",
+        "specs_heading": "Puzzle specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Designs and weights"
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Plastic"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Color box (English or Russian options)"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Game duration",
+            "value": "About 50 minutes"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Players",
+            "value": "2"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Difficulty",
+            "value": "Junior"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 magic bead puzzle set, 1 instruction manual"
+          }
+        },
+        "note_7": {
+          "type": "note",
+          "settings": {
+            "text": "055 Magic beads, 171 g"
+          }
+        },
+        "note_8": {
+          "type": "note",
+          "settings": {
+            "text": "056 Arrows, 143 g"
+          }
+        },
+        "note_9": {
+          "type": "note",
+          "settings": {
+            "text": "057 XO pattern, 154 g"
+          }
+        },
+        "note_10": {
+          "type": "note",
+          "settings": {
+            "text": "058 Russian square bars, 146 g"
+          }
+        },
+        "note_11": {
+          "type": "note",
+          "settings": {
+            "text": "059 Russian rhombus bar, 157 g"
+          }
+        },
+        "note_12": {
+          "type": "note",
+          "settings": {
+            "text": "060 Tetris-style cube, 155 g"
+          }
+        },
+        "note_13": {
+          "type": "note",
+          "settings": {
+            "text": "061 Cylinder bar, 161 g"
+          }
+        },
+        "note_14": {
+          "type": "note",
+          "settings": {
+            "text": "062 Magic ring, 135 g"
+          }
+        },
+        "note_15": {
+          "type": "note",
+          "settings": {
+            "text": "063 Magic bar, 183 g"
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "note_7",
+        "note_8",
+        "note_9",
+        "note_10",
+        "note_11",
+        "note_12",
+        "note_13",
+        "note_14",
+        "note_15"
+      ]
+    },
+    "pl_04_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "square",
+        "color_scheme": "accent-2",
+        "eyebrow": "Nine designs",
+        "heading": "Pick a pattern, then work out how every piece fits",
+        "text": "Designs include magic beads, arrows, XO shapes, Russian square and rhombus bars, a Tetris-style cube, cylinder bars, a magic ring and a magic bar. Each one is a different way to practice logic.",
+        "cta_label": "Choose your puzzle",
+        "product_image_index": 4,
+        "image_alt": "Nine open puzzle cases in a three by three grid, each filled with a different colorful bead or block pattern"
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Color box packaging with English or Russian options"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Instruction manual included"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Compact, pocket-sized design"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_05_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Puzzle questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Find your next brain teaser",
+        "cta_text": "Pick one of the nine designs and add it to your cart.",
+        "show_price": true,
+        "cta_label": "Choose your puzzle"
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "How long does a game take?",
+            "answer": "<p>The manufacturer lists a game duration of about 50 minutes.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "How many people can play?",
+            "answer": "<p>It is listed as a 2-player game.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "Which designs can I choose?",
+            "answer": "<p>Nine designs, numbered 055 to 063, from magic beads to a magic bar.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Is an instruction manual included?",
+            "answer": "<p>Yes. The packing list includes 1 instruction manual.</p>"
+          }
+        },
+        "policies_5": {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "policies_5"
+      ]
+    },
+    "pl_06_ugc_videos": {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "center",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "portrait",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": true,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_features",
+    "pl_03_specs",
+    "pl_04_image_text",
+    "pl_05_faq_cta",
+    "pl_06_ugc_videos",
+    "related-products"
+  ]
+}

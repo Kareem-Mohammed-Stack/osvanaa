@@ -1,0 +1,283 @@
+{
+  "handle": "childrens-sticky-ball-throwing-target-game",
+  "suffix": "lp-childrens-sticky-ball-throwing-target-game",
+  "badge": "13 animal and space targets",
+  "benefits": [
+    [
+      "target",
+      "Animal target disk with sticky balls"
+    ],
+    [
+      "move",
+      "Rolls up for easy carrying"
+    ],
+    [
+      "home",
+      "Indoor and outdoor play"
+    ],
+    [
+      "paw",
+      "13 animal and space designs"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "Sticky ball throwing game",
+        "heading": "A target that rolls up and goes where the play goes",
+        "text": "The target is made from thickened flannel, and the product photos show it rolled up for carrying. Add sticky balls and children can play at home or take the game outside.",
+        "cta_label": "Choose your target",
+        "product_image_index": 1,
+        "image_alt": "Flannel target disks rolled up like scrolls, with product notes about thickened flannel and easy carrying"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Soft, non-toxic fabric"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "3 or 6 sticky balls per set"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "OPP bag packaging"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "centered",
+        "color_scheme": "inverse",
+        "eyebrow": "Throw and stick",
+        "heading": "Pick an animal, take aim, stick the ball",
+        "text": "Vibrant animal-themed disks and sticky balls give children a throwing game that promotes cognitive development and parent-child play.",
+        "cta_label": "Choose your target",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 3,
+        "image_alt": "Monkey and elephant dart boards in a cartoon scene with sticky balls"
+      }
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "cards",
+        "columns": "3",
+        "color_scheme": "background-1",
+        "eyebrow": "Details",
+        "heading": "What this game is made of"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Soft fabric",
+            "text": "Soft, non-toxic fabric is described as child-safe."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Parent-child fun",
+            "text": "Throwing games promote interaction between children and parents."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkles",
+            "title": "Colorful designs",
+            "text": "Vibrant animal-themed disks and sticky balls attract attention."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "accent-2",
+        "specs_heading": "Set details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Designs"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Cloth"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Product type",
+            "value": "Sticky ball throwing toy"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Included",
+            "value": "Target disk, sticky balls"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Ball quantity",
+            "value": "3 or 6 sticky balls per set"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "OPP bag"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Blue elephant"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Purple elephant"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Yellow fish"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Bear cat"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Rabbit"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Monkey"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Squirrel"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Monkey 2"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Space"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Triangle dragon"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Tiger"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Before you buy",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Ready to throw?",
+        "cta_text": "Choose your target design and add it to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your target"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How many sticky balls come with it?",
+            "answer": "<p>Sets include 3 or 6 sticky balls, depending on the set.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Where can it be used?",
+            "answer": "<p>Indoors at home or outdoors.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made from?",
+            "answer": "<p>Soft cloth fabric, described as non-toxic.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How many designs are there?",
+            "answer": "<p>There are 13 options in the Color selector, including animals and a space design.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

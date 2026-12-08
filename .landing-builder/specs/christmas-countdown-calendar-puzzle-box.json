@@ -1,0 +1,222 @@
+{
+  "handle": "christmas-countdown-calendar-puzzle-box",
+  "suffix": "lp-christmas-countdown-calendar-puzzle-box",
+  "badge": "24 compartments · mystery squishy toys",
+  "benefits": [
+    [
+      "gift",
+      "24 daily surprises to open"
+    ],
+    [
+      "bell",
+      "A countdown to Christmas"
+    ],
+    [
+      "sparkles",
+      "Squishy dumpling fidget toys"
+    ],
+    [
+      "hand",
+      "Soft TPR for tactile fidgeting"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "accent-1",
+        "eyebrow": "Mystery dumpling advent calendar",
+        "heading": "Twenty-four little surprises to open before Christmas",
+        "text": "Each of the 24 compartments hides a squishy toy or blind box surprise, so every day of the countdown brings something new to squeeze and collect.",
+        "cta_label": "Get the calendar",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Mystery Dumpling advent calendar box with Christmas decorations and squishy dumpling characters in front"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "24",
+            "label": "compartments"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "15-35",
+            "label": "listed age range"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "background-1",
+        "eyebrow": "What is inside",
+        "heading": "Squishy dumplings with holiday hats and horns",
+        "text": "The compartments hold unique squishy toys in a soft TPR material. The photo shows the kind of characters you can find, from reindeer to Santa hat dumplings. Your exact toys are a surprise.",
+        "cta_label": "Get the calendar",
+        "product_image_index": 2,
+        "image_alt": "Grid of colorful squishy dumpling toys, some with reindeer antlers and Santa hats"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "24 compartments open one at a time"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Unique squishy toy or blind box in each"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Color box packaging"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "accent-2",
+        "specs_heading": "Calendar details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "TPR (thermoplastic rubber)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Compartments",
+            "value": "24"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Age recommendation",
+            "value": "15-35 years (teenagers and adults)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Skills",
+            "value": "Visual, emotional, manual dexterity, sensory perception"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Style",
+            "value": "24-hole Christmas blind box, style A"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Color box"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 Christmas advent calendar blind box"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Each toy is a surprise, so contents are not shown in advance."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "This calendar is sold as one style: the 24-hole Christmas blind box A."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Calendar questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Start your own countdown",
+        "cta_text": "Add the advent calendar to your cart.",
+        "show_price": true,
+        "cta_label": "Get the calendar"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How many surprises are inside?",
+            "answer": "<p>There are 24 compartments, and each holds a squishy toy or blind box surprise.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>The toys are made of TPR (thermoplastic rubber).</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Who is it for?",
+            "answer": "<p>The manufacturer recommends it for ages 15 to 35, teenagers and adults.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is it a good gift?",
+            "answer": "<p>It is listed as suitable for gifting, including at Christmas.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

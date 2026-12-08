@@ -1,0 +1,96 @@
+{
+  "handle": "6-color-sensory-slime-toy-set-for-kids",
+  "suffix": "lp-6-color-sensory-slime-toy-set-for-kids",
+  "url": "http://127.0.0.1:9292/products/6-color-sensory-slime-toy-set-for-kids?view=lp-6-color-sensory-slime-toy-set-for-kids",
+  "at": "2026-12-06T12:34:30.278Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "6-Color Sensory Slime Toy Set for Kids",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          31,
+          26,
+          21,
+          20
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "6-Color Sensory Slime Toy Set for Kids",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          31,
+          26,
+          21,
+          20
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "45187228598350",
+    "after": "45187228631118",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "45187228631118",
+    "submitted": "45187228631118",
+    "requests": 1
+  }
+}

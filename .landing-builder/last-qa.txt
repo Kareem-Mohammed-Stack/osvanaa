@@ -1,0 +1,5 @@
+FAIL color-changing-sensory-slime-toy
+  - desktop: only 0 landing sections rendered
+  - desktop: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)
+  - mobile: only 0 landing sections rendered
+  - mobile: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)

@@ -1,0 +1,96 @@
+{
+  "handle": "childrens-kinetic-sand-play-kit-with-sandbox-tray-molds-and-construction-toys-indoor-sensory-activity-gift",
+  "suffix": "lp-childrens-kinetic-sand-play-kit-with-sandbox-tray-molds-a",
+  "url": "http://127.0.0.1:9292/products/childrens-kinetic-sand-play-kit-with-sandbox-tray-molds-and-construction-toys-indoor-sensory-activity-gift?view=lp-childrens-kinetic-sand-play-kit-with-sandbox-tray-molds-a",
+  "at": "2026-12-06T12:49:09.528Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Children's Kinetic Sand Play Kit with Sandbox Tray Molds and Construction Toys Indoor Sensory Activity Gift",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          23,
+          34,
+          33,
+          16
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 7,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Children's Kinetic Sand Play Kit with Sandbox Tray Molds and Construction Toys Indoor Sensory Activity Gift",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          23,
+          34,
+          33,
+          16
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 7,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "45187225813070",
+    "after": "45187226009678",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "45187226009678",
+    "submitted": "45187226009678",
+    "requests": 1
+  }
+}

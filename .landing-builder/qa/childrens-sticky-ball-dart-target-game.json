@@ -1,0 +1,96 @@
+{
+  "handle": "childrens-sticky-ball-dart-target-game",
+  "suffix": "lp-childrens-sticky-ball-dart-target-game",
+  "url": "http://127.0.0.1:9292/products/childrens-sticky-ball-dart-target-game?view=lp-childrens-sticky-ball-dart-target-game",
+  "at": "2026-12-06T12:50:33.601Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Childrens Sticky Ball Dart Target Game",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          32,
+          23,
+          28,
+          26
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 9,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Childrens Sticky Ball Dart Target Game",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          32,
+          23,
+          28,
+          26
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 9,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "45187219750990",
+    "after": "45187220013134",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "45187220013134",
+    "submitted": "45187220013134",
+    "requests": 1
+  }
+}

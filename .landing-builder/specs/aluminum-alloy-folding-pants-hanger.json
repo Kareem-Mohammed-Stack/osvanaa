@@ -1,0 +1,216 @@
+{
+  "handle": "aluminum-alloy-folding-pants-hanger",
+  "suffix": "lp-aluminum-alloy-folding-pants-hanger",
+  "badge": "Aluminum alloy · Folds away",
+  "benefits": [
+    [
+      "layers",
+      "Keeps trousers organized and reachable"
+    ],
+    [
+      "shield",
+      "Sturdy aluminum alloy frame"
+    ],
+    [
+      "move",
+      "Folds away for compact storage"
+    ],
+    [
+      "home",
+      "A sleek addition to your wardrobe"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "centered",
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "Closet organizer",
+        "heading": "More trousers on the rail, less clutter",
+        "text": "A folding aluminum alloy hanger that keeps trousers neatly organized and easy to reach, then folds away for compact closet storage.",
+        "cta_label": "See the price",
+        "product_image_index": 0,
+        "image_alt": "Gold folding pants hanger with several holes along its bar, resting on a teal round stand"
+      }
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "background-1",
+        "eyebrow": "In the wardrobe",
+        "heading": "Hang several pieces from a single hook",
+        "text": "The hanger has a row of openings along its bar so garments hang one beside another instead of piled together, and it folds away when you are done.",
+        "cta_label": "Order yours",
+        "product_image_index": 2,
+        "image_alt": "Folding hanger with rows of beige shirts hanging from it on a closet rail"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Aluminum alloy frame"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Folds away for compact storage"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Keeps trousers neatly organized"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "solid",
+        "columns": "2",
+        "color_scheme": "accent-2",
+        "eyebrow": "At a glance",
+        "heading": "Simple storage that tidies up fast",
+        "text": "Points from the manufacturer's description."
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "layers",
+            "title": "Neat and accessible",
+            "text": "Keep trousers neatly organized and accessible."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Sturdy frame",
+            "text": "Aluminum alloy offers a sturdy frame."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "move",
+            "title": "Folds away",
+            "text": "Folds away for compact closet storage."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "home",
+            "title": "Sleek look",
+            "text": "A sleek addition to your wardrobe."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "inverse",
+        "specs_heading": "Hanger details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Aluminum alloy"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Style",
+            "value": "Folding hanger"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Package includes",
+            "value": "Folding pants hanger"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Check the weight limit that suits your garments before loading it."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Wipe clean with a soft, dry cloth and store in a cool, dry place."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Hanger questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Tidy the rail today",
+        "cta_text": "One folding hanger to keep trousers organized.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Add to cart"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>The frame is aluminum alloy.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Does it fold?",
+            "answer": "<p>Yes. It folds away for compact closet storage.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it for?",
+            "answer": "<p>Keeping trousers neatly organized and accessible in your wardrobe.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

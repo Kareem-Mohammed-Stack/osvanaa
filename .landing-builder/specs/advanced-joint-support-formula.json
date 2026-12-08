@@ -1,0 +1,236 @@
+{
+  "handle": "advanced-joint-support-formula",
+  "suffix": "lp-advanced-joint-support-formula",
+  "badge": "Botanical and probiotic ingredients",
+  "benefits": [
+    [
+      "leaf",
+      "Botanical and probiotic ingredients"
+    ],
+    [
+      "move",
+      "Supports comfortable joint movement"
+    ],
+    [
+      "feather",
+      "Helps maintain natural flexibility"
+    ],
+    [
+      "heart",
+      "Made for active lifestyle routines"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "square",
+        "color_scheme": "inverse",
+        "eyebrow": "Joint support",
+        "heading": "Built around movement",
+        "text": "Advanced Joint Support Formula is described as a supplement that supports comfortable joint movement and mobility and helps maintain natural flexibility. It combines botanical and probiotic ingredients and is made for active routines.",
+        "cta_label": "See the price",
+        "product_image_index": 1,
+        "image_alt": "White supplement bottle with a joint support badge, shown with turmeric and capsules beside it"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Supports comfortable joint movement and mobility"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Helps maintain natural flexibility"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Botanical and probiotic ingredients"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "accent-1",
+        "eyebrow": "Daily routine",
+        "heading": "A supplement for people who like to keep moving",
+        "text": "The formula is written for active lifestyle routines, from morning walks to weekend plans, and is meant to be part of your day rather than a one-off.",
+        "cta_label": "Choose this formula",
+        "product_image_index": 0,
+        "image_alt": "Joint support supplement bottle on a round teal display stand"
+      }
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "rows",
+        "columns": "2",
+        "color_scheme": "background-1",
+        "eyebrow": "What the formula offers",
+        "heading": "Four points from the product description",
+        "text": "Taken directly from the manufacturer's description."
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "move",
+            "title": "Comfortable joint movement",
+            "text": "Supports comfortable joint movement and mobility."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "feather",
+            "title": "Natural flexibility",
+            "text": "Helps maintain natural flexibility."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "leaf",
+            "title": "Botanical and probiotic",
+            "text": "Botanical and probiotic ingredients."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkles",
+            "title": "Active lifestyle",
+            "text": "Made for active lifestyle routines."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-1",
+        "specs_heading": "Product details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Safety and storage"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Type",
+            "value": "Joint support formula"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Ingredients",
+            "value": "Botanical and probiotic"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Compatibility",
+            "value": "Universal"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Package includes",
+            "value": "1 Advanced Joint Support Formula, quick start guide"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Store in a cool, dry place away from direct sunlight."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "This product is a supplement, not a medicine. Check with your doctor before use, especially if you are pregnant, nursing, taking medication or have a health condition."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Check the label on the bottle for ingredients, serving size and directions."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "faq_heading": "Common questions",
+        "cta_scheme": "accent-2",
+        "cta_heading": "Keep your routine moving",
+        "cta_text": "Add the formula to your cart and check the bottle label for directions.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Add to cart"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it for?",
+            "answer": "<p>The description says it supports comfortable joint movement and mobility and helps maintain natural flexibility.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What ingredients does it contain?",
+            "answer": "<p>It is described as having botanical and probiotic ingredients. See the label for the full list.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Should I talk to my doctor first?",
+            "answer": "<p>Yes, we recommend checking with your doctor before starting any supplement.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What comes in the package?",
+            "answer": "<p>1 bottle of Advanced Joint Support Formula and a quick start guide.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

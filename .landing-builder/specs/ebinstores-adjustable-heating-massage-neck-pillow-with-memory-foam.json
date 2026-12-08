@@ -1,0 +1,250 @@
+{
+  "handle": "ebinstores-adjustable-heating-massage-neck-pillow-with-memory-foam",
+  "suffix": "lp-ebinstores-adjustable-heating-massage-neck-pillow-with-me",
+  "badge": "Memory foam · Heating + massage",
+  "benefits": [
+    [
+      "bed",
+      "Soft memory foam cushioning"
+    ],
+    [
+      "move",
+      "Adjustable height for your fit"
+    ],
+    [
+      "thermometer",
+      "Built-in heating function"
+    ],
+    [
+      "hand",
+      "Massage for relaxing comfort"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-2",
+        "eyebrow": "Neck pillow",
+        "heading": "A neck pillow that rests, warms and massages",
+        "text": "Ergonomic neck and cervical support in a soft memory foam shape, with adjustable height and a heating and massage function for relaxing comfort.",
+        "cta_label": "See the price",
+        "product_image_index": 0,
+        "image_alt": "Gray and orange neck pillow with a curved memory foam shape on a teal display stand"
+      }
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "accent-2",
+        "eyebrow": "Shaped for your neck",
+        "heading": "Support that follows the curve of your neck",
+        "text": "The pillow is designed around ergonomic neck and cervical support. Soft memory foam cushions the area comfortably, and the height can be adjusted for a personalized fit.",
+        "cta_label": "Order yours",
+        "product_image_index": 2,
+        "image_alt": "Neck pillow shown from the side with two views of a person resting their neck on it"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Ergonomic neck and cervical support"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Soft memory foam cushioning"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Adjustable height"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "cards",
+        "columns": "2",
+        "color_scheme": "background-1",
+        "eyebrow": "Built in",
+        "heading": "Four features, one pillow",
+        "text": "Everything listed here comes from the manufacturer's description."
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "bed",
+            "title": "Memory foam comfort",
+            "text": "Soft memory foam cushions comfortably."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "move",
+            "title": "Adjustable height",
+            "text": "Set the height to suit your own fit."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "thermometer",
+            "title": "Heating",
+            "text": "A heating function for relaxing comfort."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Massage",
+            "text": "A massage function for relaxing comfort."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "tall",
+        "color_scheme": "inverse",
+        "eyebrow": "Warm and relaxed",
+        "heading": "A heated zone for tense-feeling necks",
+        "text": "Heating and massage are combined in one pillow so you can settle in and relax at the end of the day.",
+        "cta_label": "Add to your cart",
+        "product_image_index": 3,
+        "image_alt": "Woman resting with eyes closed on a gray neck pillow with an orange heated zone"
+      }
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "background-1",
+        "specs_heading": "Neck pillow details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Cushioning",
+            "value": "Soft memory foam"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Height",
+            "value": "Adjustable"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Functions",
+            "value": "Heating and massage"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Support",
+            "value": "Ergonomic neck and cervical support"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Read the included guide before first use."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Store in a cool, dry place away from direct sunlight."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "If you have a medical condition or ongoing neck pain, check with your doctor before using heat or massage."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "accent-2",
+        "faq_heading": "Neck pillow questions",
+        "cta_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "cta_heading": "Give your neck a softer place to rest",
+        "cta_text": "Memory foam support, adjustable height, heating and massage in one pillow.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Add to cart"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What does the pillow do?",
+            "answer": "<p>It offers ergonomic neck and cervical support with soft memory foam, adjustable height, and heating and massage functions.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Can I adjust the height?",
+            "answer": "<p>Yes. The description lists adjustable height for a personalized fit.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How should I look after it?",
+            "answer": "<p>Read the included guide before first use and store it in a cool, dry place away from direct sunlight.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is it a medical device?",
+            "answer": "<p>The description does not make medical claims. If you have a health concern, check with your doctor before use.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

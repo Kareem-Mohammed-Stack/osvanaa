@@ -1,0 +1,243 @@
+{
+  "handle": "best-natures-cosmetics-organic-soursop-oil",
+  "suffix": "lp-best-natures-cosmetics-organic-soursop-oil",
+  "badge": "Organic · Cold-pressed",
+  "benefits": [
+    [
+      "leaf",
+      "Naturally sourced organic soursop oil"
+    ],
+    [
+      "droplet",
+      "Cold-pressed to retain natural quality"
+    ],
+    [
+      "sparkles",
+      "Moisturizes skin and hair"
+    ],
+    [
+      "heart",
+      "Versatile for everyday beauty care"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "eyebrow": "Beauty oil",
+        "heading": "One drop-bottle of soursop oil for skin and hair",
+        "text": "Naturally sourced organic soursop oil, cold-pressed to retain natural quality. It moisturizes skin and hair and fits into everyday beauty care.",
+        "cta_label": "See the price",
+        "product_image_index": 1,
+        "image_alt": "Amber dropper bottle of unrefined soursop oil beside its glass dropper filled with golden oil"
+      }
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "background-1",
+        "eyebrow": "Cold-pressed",
+        "heading": "Pressed to keep what the fruit gives",
+        "text": "The oil is cold-pressed to retain natural quality. The bottle label shown in the photos reads unrefined and cold pressed.",
+        "cta_label": "Order yours",
+        "product_image_index": 3,
+        "image_alt": "Soursop oil bottle on a green label panel listing cold pressed, unrefined and premium quality"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Naturally sourced organic soursop oil"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Cold-pressed"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Unrefined, per the label shown"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "cards",
+        "columns": "2",
+        "color_scheme": "accent-2",
+        "eyebrow": "In your routine",
+        "heading": "Versatile, simple beauty care",
+        "text": "From the manufacturer's description."
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "leaf",
+            "title": "Naturally sourced",
+            "text": "Organic soursop oil from a natural source."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "droplet",
+            "title": "Cold-pressed",
+            "text": "Cold-pressed to retain natural quality."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkles",
+            "title": "For skin and hair",
+            "text": "Moisturizes skin and hair."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Everyday care",
+            "text": "Versatile for everyday beauty care."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "inverse",
+        "specs_heading": "Oil details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Use and storage"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Type",
+            "value": "Organic soursop oil"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Process",
+            "value": "Cold-pressed"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Used for",
+            "value": "Skin and hair moisturizing"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Bottle",
+            "value": "Glass dropper bottle, as shown"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Package includes",
+            "value": "1 bottle of soursop oil"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Store in a cool, dry place away from direct sunlight."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Check the label for directions. Stop using it if irritation occurs, and keep it out of reach of children."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "This page makes no medical claims."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Oil questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Add the oil to your routine",
+        "cta_text": "Organic, cold-pressed soursop oil for skin and hair.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Add to cart"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it?",
+            "answer": "<p>A naturally sourced, organic soursop oil.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How is it made?",
+            "answer": "<p>It is cold-pressed to retain natural quality.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it used for?",
+            "answer": "<p>The description says it moisturizes skin and hair and suits everyday beauty care.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How should I store it?",
+            "answer": "<p>In a cool, dry place away from direct sunlight.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

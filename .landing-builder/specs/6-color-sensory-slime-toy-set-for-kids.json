@@ -1,0 +1,242 @@
+{
+  "handle": "6-color-sensory-slime-toy-set-for-kids",
+  "suffix": "lp-6-color-sensory-slime-toy-set-for-kids",
+  "badge": "3 textures · 6-color set",
+  "benefits": [
+    [
+      "sparkles",
+      "Cloud, crystal and butter slime"
+    ],
+    [
+      "layers",
+      "6-color set in a color box"
+    ],
+    [
+      "hand",
+      "Hands-on sensory play"
+    ],
+    [
+      "smile",
+      "Made for ages 4 to 6"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "inverse",
+        "eyebrow": "Slime kit",
+        "heading": "Three slime textures, six colors, one box",
+        "text": "This kit brings cloud slime, crystal slime and butter slime together so children can compare how each one stretches, squishes and holds toppings. Choose the whale bay set or the pink mist forest set.",
+        "cta_label": "Choose your set",
+        "product_image_index": 0,
+        "image_alt": "Blue whale bay slime kit showing cloud, butter and crystal slime jars with toppings and the slime kit box"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Cloud, crystal and butter slime"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Clay-based composition"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Packed in a color box"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "rows",
+        "columns": "2",
+        "color_scheme": "background-1",
+        "eyebrow": "Why kids reach for it",
+        "heading": "Play that is all about touch"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Multiple textures",
+            "text": "Cloud, crystal and butter slime give children different feels to explore."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "smile",
+            "title": "Stress relief toy",
+            "text": "Designed as a decompression toy to squeeze and stretch."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "puzzle",
+            "title": "Creative play",
+            "text": "Supports creativity, motor skills and sensory development, according to the manufacturer."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Play together",
+            "text": "Easy to share, which invites parent-child play."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "accent-2",
+        "specs_heading": "Slime kit details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Clay-based composition"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Colors",
+            "value": "6-color set (varies by design)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Color box"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Category",
+            "value": "Slime stress relief toy"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "Children, 4 to 6 years old"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 slime set, 1 color box"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Two designs are available: whale bay and pink mist forest. Pick one in the Specification option."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Check the recommended age of 4 to 6 years before buying."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "accent-1",
+        "eyebrow": "Pick a theme",
+        "heading": "Ocean blue or pink mist: which set is yours?",
+        "text": "Both sets follow the same 6-color, three-texture plan. The difference is the theme: whale bay in cool blues, or pink mist forest in candy pinks and purples.",
+        "cta_label": "Choose your set",
+        "product_image_index": 3,
+        "image_alt": "Pink mist forest slime kit with cloud, butter and crystal slime jars decorated with candy toppings"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Slime kit questions",
+        "cta_scheme": "inverse",
+        "cta_heading": "Open a box of slime",
+        "cta_text": "Choose whale bay or pink mist forest, then add the set to your cart.",
+        "show_price": true,
+        "cta_label": "Choose your set"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Which textures are included?",
+            "answer": "<p>The kit includes cloud slime, crystal slime and butter slime.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How many colors are in the set?",
+            "answer": "<p>Each set is a 6-color set. The exact colors vary by design.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it for?",
+            "answer": "<p>The manufacturer lists children aged 4 to 6 years.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What comes in the box?",
+            "answer": "<p>One slime set in a color box.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

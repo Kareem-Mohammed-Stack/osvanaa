@@ -1,0 +1,259 @@
+{
+  "handle": "childrens-sticky-ball-dart-target-game",
+  "suffix": "lp-childrens-sticky-ball-dart-target-game",
+  "badge": "9 animal designs · sticky-ball target game",
+  "benefits": [
+    [
+      "target",
+      "Sticky-ball throwing target game"
+    ],
+    [
+      "home",
+      "Indoor and outdoor play"
+    ],
+    [
+      "smile",
+      "Parent-child and group games"
+    ],
+    [
+      "paw",
+      "9 animal and Santa designs"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "accent-2",
+        "eyebrow": "Sticky ball dart game",
+        "heading": "Throw, stick and score on a friendly animal target",
+        "text": "A soft cloth target with a scoring bullseye and sticky balls that cling to it. Pick a crocodile, monkey, panda, Santa, rabbit, blue elephant or squirrel.",
+        "cta_label": "Choose your target",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 4,
+        "image_alt": "Panda, monkey, rabbit, crocodile and Santa cloth dart targets with colored scoring rings"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "9",
+            "label": "designs"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "In + out",
+            "label": "play anywhere"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "solid",
+        "columns": "4",
+        "color_scheme": "background-1",
+        "eyebrow": "Made for play",
+        "heading": "Simple rules, a lot of throwing"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "target",
+            "title": "Aim and score",
+            "text": "Builds hand-eye coordination and throwing accuracy."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Play together",
+            "text": "Encourages parent-child bonding and cooperative games."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "home",
+            "title": "Inside or outside",
+            "text": "Suitable for both indoor and outdoor recreation."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Soft cloth and sticky balls",
+            "text": "Soft cloth target with non-toxic adhesive balls, according to the manufacturer."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "inverse",
+        "eyebrow": "Hang it up",
+        "heading": "Throw it at will, indoors or out",
+        "text": "Hang the target where there is room to throw, then let children aim the sticky balls at the scoring rings. The product photos show it used both inside the home and outdoors.",
+        "cta_label": "Choose your target",
+        "product_image_index": 2,
+        "image_alt": "Two children throwing sticky balls at crocodile targets, one indoors and one outdoors"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Sticky balls and instruction manual included"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Cloth material"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Packed in a bag"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "background-1",
+        "specs_heading": "Game details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Cloth"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Function",
+            "value": "Throwing target game"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Designs",
+            "value": "Crocodile, monkey, panda, Santa Claus, rabbit, blue elephant, squirrel"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "DIY capability",
+            "value": "Yes"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Bagged"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 sticky ball dart target set, sticky balls, 1 instruction manual"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Pick your animal in the Color option."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Target size varies by design, so look at the photo of the one you choose."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Game questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Find the target for your next game",
+        "cta_text": "Choose an animal and add the dart game to your cart.",
+        "show_price": true,
+        "cta_label": "Choose your target"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What do the balls stick to?",
+            "answer": "<p>They cling to the soft cloth target, so there are no sharp darts.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Can it be used outdoors?",
+            "answer": "<p>Yes. It is suitable for both indoor and outdoor play.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Which designs are available?",
+            "answer": "<p>Crocodile, monkey, panda, Santa Claus, rabbit, blue elephant and squirrel designs.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What comes in the package?",
+            "answer": "<p>The target, sticky balls and an instruction manual.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+PASS christmas-countdown-calendar-puzzle-box
+live theme 157000040526: kit verified | templates verified 1/1
+PASS christmas-elk-cloak-outfit-for-pets
+FAIL christmas-halloween-mystery-box-acrylic-owl-husky-dog-hanging-ornaments-surprise-holiday-decorations
+  - desktop: H1 count 2
+  - desktop: only 0 landing sections rendered
+  - desktop: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)
+  - note: variant id unchanged after clicking options (may be same variant or unavailable combo)
+  - mobile: H1 count 2
+  - mobile: only 0 landing sections rendered
+  - mobile: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)
+FAIL christmas-pet-surprise-blind-box-toys
+  - desktop: only 0 landing sections rendered
+  - desktop: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)
+  - mobile: only 0 landing sections rendered
+  - mobile: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)
+FAIL christmas-themed-squishy-dumplings-fidget-toys-stress-relief-slow-rising-bun-squeeze-balls-for-adults-kids-holiday-gift
+  - desktop: only 0 landing sections rendered
+  - desktop: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)
+  - mobile: only 0 landing sections rendered
+  - mobile: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)
+FAIL color-changing-sensory-slime-toy
+  - desktop: only 0 landing sections rendered
+  - desktop: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)
+  - mobile: only 0 landing sections rendered
+  - mobile: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)
+BATCHDONE

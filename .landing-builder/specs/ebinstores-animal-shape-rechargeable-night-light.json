@@ -1,0 +1,247 @@
+{
+  "handle": "ebinstores-animal-shape-rechargeable-night-light",
+  "suffix": "lp-ebinstores-animal-shape-rechargeable-night-light",
+  "badge": "Rechargeable · 3 brightness settings",
+  "benefits": [
+    [
+      "battery",
+      "Rechargeable, no battery swaps"
+    ],
+    [
+      "light",
+      "Three brightness settings"
+    ],
+    [
+      "paw",
+      "Charming animal design"
+    ],
+    [
+      "bed",
+      "For bedrooms and nurseries"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "centered",
+        "color_scheme": "background-2",
+        "eyebrow": "Night light",
+        "heading": "A soft little animal glow for bedtime",
+        "text": "A rechargeable night light with a charming animal design. Pick one of three brightness settings to suit the room.",
+        "cta_label": "See the price",
+        "product_image_index": 0,
+        "image_alt": "Yellow kitten-shaped night light lying on a round teal display stand"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "3",
+            "label": "brightness settings"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "Animal",
+            "label": "shaped design"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "square",
+        "color_scheme": "accent-2",
+        "eyebrow": "Cozy spaces",
+        "heading": "Bedside company that stays out of the way",
+        "text": "The light is suitable for bedrooms and nurseries, with a rounded animal shape that suits a shelf or nightstand.",
+        "cta_label": "Order yours",
+        "product_image_index": 1,
+        "image_alt": "Glowing cream kitten-shaped night light on a bedside surface next to a toy"
+      }
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "cards",
+        "columns": "2",
+        "color_scheme": "background-1",
+        "eyebrow": "Why it suits the night",
+        "heading": "Simple light, three levels",
+        "text": "From the manufacturer's description."
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "battery",
+            "title": "Rechargeable",
+            "text": "A rechargeable light for nighttime comfort."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "light",
+            "title": "Three brightness settings",
+            "text": "Choose the level that fits the room."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "paw",
+            "title": "Animal design",
+            "text": "A charming shape for cozy spaces."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "bed",
+            "title": "Bedrooms and nurseries",
+            "text": "Suitable for a child's room or a nursery."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "tall",
+        "color_scheme": "inverse",
+        "eyebrow": "Cuddly shape",
+        "heading": "Soft to look at, easy to place anywhere",
+        "text": "The photos show the light glowing warmly on a fur rug and in a hand, so it is easy to picture on a nightstand or shelf.",
+        "cta_label": "Add to your cart",
+        "product_image_index": 3,
+        "image_alt": "Hand resting on a glowing kitten-shaped night light"
+      }
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "background-1",
+        "specs_heading": "Night light details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Power",
+            "value": "Rechargeable"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Brightness",
+            "value": "Three settings"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Design",
+            "value": "Animal shape"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Best for",
+            "value": "Bedrooms and nurseries"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Package includes",
+            "value": "1 Animal Shape Rechargeable Night Light"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Store in a cool, dry place away from direct sunlight."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Wipe clean with a soft, dry cloth."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "accent-2",
+        "faq_heading": "Night light questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "Bring a little light to bedtime",
+        "cta_text": "Rechargeable, three brightness settings and a friendly animal shape.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Add to cart"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is it rechargeable?",
+            "answer": "<p>Yes. The description lists it as a rechargeable light.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How many brightness settings are there?",
+            "answer": "<p>Three.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Where can I use it?",
+            "answer": "<p>It is described as suitable for bedrooms and nurseries.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How do I clean it?",
+            "answer": "<p>Wipe it clean with a soft, dry cloth.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

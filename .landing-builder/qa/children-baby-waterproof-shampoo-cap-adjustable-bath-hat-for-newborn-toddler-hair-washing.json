@@ -1,0 +1,96 @@
+{
+  "handle": "children-baby-waterproof-shampoo-cap-adjustable-bath-hat-for-newborn-toddler-hair-washing",
+  "suffix": "lp-children-baby-waterproof-shampoo-cap-adjustable-bath-hat",
+  "url": "http://127.0.0.1:9292/products/children-baby-waterproof-shampoo-cap-adjustable-bath-hat-for-newborn-toddler-hair-washing?view=lp-children-baby-waterproof-shampoo-cap-adjustable-bath-hat",
+  "at": "2026-12-06T12:48:22.310Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Children Baby Waterproof Shampoo Cap Adjustable Bath Hat for Newborn Toddler Hair Washing",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          39,
+          39,
+          30,
+          36
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 18,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Children Baby Waterproof Shampoo Cap Adjustable Bath Hat for Newborn Toddler Hair Washing",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          39,
+          39,
+          30,
+          36
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 18,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "45187222798414",
+    "after": "45187223355470",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "45187223355470",
+    "submitted": "45187223355470",
+    "requests": 1
+  }
+}

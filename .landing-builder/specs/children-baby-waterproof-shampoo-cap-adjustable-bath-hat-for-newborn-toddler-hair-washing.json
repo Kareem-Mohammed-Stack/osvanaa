@@ -1,0 +1,260 @@
+{
+  "handle": "children-baby-waterproof-shampoo-cap-adjustable-bath-hat-for-newborn-toddler-hair-washing",
+  "suffix": "lp-children-baby-waterproof-shampoo-cap-adjustable-bath-hat",
+  "badge": "Adjustable fit · newborn to toddler",
+  "benefits": [
+    [
+      "droplet",
+      "Helps keep shampoo out of eyes and ears"
+    ],
+    [
+      "ruler",
+      "Adjustable for newborn to toddler heads"
+    ],
+    [
+      "feather",
+      "Soft PE material, 69 g per cap"
+    ],
+    [
+      "wash",
+      "Smooth surface rinses and dries fast"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "scheme-64a2b88c-c634-4339-8359-e0e748086a7e",
+        "eyebrow": "Baby bath hat",
+        "heading": "Hair wash time, with the water kept off the face",
+        "text": "This adjustable shampoo cap is made to block shampoo and water from the eyes, ears and face while you rinse. Pick a crocodile, dino, crown, bear, owl or elf design.",
+        "cta_label": "Choose a design",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 3,
+        "image_alt": "Yellow and blue crocodile-style baby shampoo cap with an open ring for the head"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "69 g",
+            "label": "per cap"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "18",
+            "label": "style and color options"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "background-1",
+        "specs_heading": "Size and material",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "PE (polyethylene)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Net weight",
+            "value": "0.069 kg per piece"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Crocodile style",
+            "value": "22 x 24.5 x 6 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Crown style",
+            "value": "24 x 23 x 4 cm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Other styles",
+            "value": "Approx. 22-24 cm diameter"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 shower cap"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Style and color are chosen in the Color option."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Sizes vary slightly by style, so compare the dimensions listed here."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "background-1",
+        "eyebrow": "Fit and flow",
+        "heading": "A three-dimensional shape that guides water away",
+        "text": "The product image describes a three-dimensional fit that stops dripping while you wash hair. The adjustable design is made to suit newborns, infants and toddlers without feeling too tight or too loose.",
+        "cta_label": "Choose a design",
+        "product_image_index": 2,
+        "image_alt": "Green and cream shampoo caps with water streaming off the brim"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Adjustable for different head sizes"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Waterproof design for hair washing"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Fun cartoon styles"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "cards",
+        "columns": "2",
+        "color_scheme": "accent-2",
+        "eyebrow": "Details",
+        "heading": "Made to be gentle and quick to clean"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "droplet",
+            "title": "Waterproof protection",
+            "text": "Designed to block shampoo and water from the eyes, ears and face."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "feather",
+            "title": "Soft PE material",
+            "text": "Described as soft, skin-friendly and non-toxic for delicate baby skin."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkles",
+            "title": "Cartoon designs",
+            "text": "Crocodile, dinosaur, crown, bear, owl and elf styles make bath time more playful."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "wash",
+            "title": "Easy cleaning",
+            "text": "The smooth surface rinses and dries quickly after use."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Bath time questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Choose your bath-time character",
+        "cta_text": "Pick a style and color, then add the shampoo cap to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose a design"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Who is it for?",
+            "answer": "<p>It is designed with an adjustable fit for newborns, infants and toddlers.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>PE (polyethylene), described by the manufacturer as soft, skin-friendly and non-toxic.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How much does it weigh?",
+            "answer": "<p>0.069 kg per piece.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How do I clean it?",
+            "answer": "<p>The smooth surface is meant for quick rinsing and drying after use.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

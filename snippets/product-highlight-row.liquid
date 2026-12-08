@@ -1,0 +1,31 @@
+{%- assign sample_names = 'Sarah M.,Emma K.,Daniel R.,Olivia T.,Priya S.,Lucas B.,Maya L.,Noah C.,Aisha N.,Ethan W.,Sofia G.,Leo P.' | split: ',' -%}
+{%- assign name_offset = product.id | modulo: sample_names.size -%}
+<div class="testimonials-marquee-set">
+  {%- for card in highlights offset: offset limit: count -%}
+    {%- assign parts = card | split: '::' -%}
+    {%- assign card_index = offset | plus: forloop.index0 -%}
+    {%- assign color_index = card_index | modulo: colors.size -%}
+    {%- assign card_name = parts[0] | strip -%}
+    {%- assign avatar = '✦' -%}
+    {%- if theme.role == 'development' -%}
+      {%- assign name_index = card_index | plus: name_offset | modulo: sample_names.size -%}
+      {%- assign card_name = sample_names[name_index] -%}
+      {%- assign name_parts = card_name | split: ' ' -%}
+      {%- assign first_initial = name_parts.first | slice: 0 -%}
+      {%- assign last_initial = name_parts.last | slice: 0 -%}
+      {%- assign avatar = first_initial | append: last_initial -%}
+    {%- endif -%}
+    <div class="testimonial-card">
+      {%- if theme.role == 'development' -%}
+        <div class="testimonial-card__stars" aria-label="Sample rating: 5 out of 5 stars">★★★★★</div>
+      {%- endif -%}
+      <p class="testimonial-card__text">{{ parts[1] | strip | escape }}</p>
+      <div class="testimonial-card__author">
+        <div class="testimonial-card__avatar" style="background-color: {{ colors[color_index] }};" aria-hidden="true">{{ avatar }}</div>
+        <div class="testimonial-card__info">
+          <p class="testimonial-card__name">{{ card_name | escape }}</p>
+        </div>
+      </div>
+    </div>
+  {%- endfor -%}
+</div>

@@ -1,0 +1,90 @@
+{
+  "handle": "color-changing-sensory-slime-toy",
+  "suffix": "lp-color-changing-sensory-slime-toy",
+  "url": "http://127.0.0.1:9292/products/color-changing-sensory-slime-toy?view=lp-color-changing-sensory-slime-toy",
+  "at": "2026-12-06T13:03:06.589Z",
+  "pass": false,
+  "issues": [
+    "desktop: only 0 landing sections rendered",
+    "desktop: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)",
+    "mobile: only 0 landing sections rendered",
+    "mobile: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Color Changing Sensory Slime Toy",
+      "h1": 1,
+      "plSections": 0,
+      "benefits": 0,
+      "bbLists": 0,
+      "bbLayout": {
+        "oneColumn": false,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": []
+      },
+      "ugcSections": 0,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 0,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 15,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 0,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Color Changing Sensory Slime Toy",
+      "h1": 1,
+      "plSections": 0,
+      "benefits": 0,
+      "bbLists": 0,
+      "bbLayout": {
+        "oneColumn": false,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": []
+      },
+      "ugcSections": 0,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 0,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 15,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 0,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "variantSwitch": {
+    "before": "45187231416398",
+    "after": "45187231875150",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "45187231875150",
+    "submitted": "45187231875150",
+    "requests": 1
+  }
+}

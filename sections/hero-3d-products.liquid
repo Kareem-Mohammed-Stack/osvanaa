@@ -1,0 +1,566 @@
+{%- liquid
+  assign hero_collection = section.settings.collection
+  assign max_products = section.settings.products_to_show
+-%}
+
+{%- style -%}
+  #Hero3d-{{ section.id }} {
+    --h3d-height: {{ section.settings.desktop_height }}px;
+    --h3d-accent: {{ section.settings.accent_color }};
+  }
+  @media screen and (max-width: 749px) {
+    #Hero3d-{{ section.id }} { --h3d-height: {{ section.settings.mobile_height }}px; }
+  }
+{%- endstyle -%}
+
+<style>
+  .h3d {
+    position: relative;
+    height: var(--h3d-height);
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .h3d__canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: grab;
+    touch-action: pan-y;
+  }
+  .h3d__canvas.is-dragging { cursor: grabbing; }
+  .h3d__content {
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 4.8rem 2rem 0;
+    text-align: center;
+    pointer-events: none;
+  }
+  .h3d__content > * { pointer-events: auto; }
+  .h3d__eyebrow {
+    display: inline-block;
+    margin: 0 0 1rem;
+    font-size: 1.3rem;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--h3d-accent);
+  }
+  .h3d__heading { margin: 0 auto 1rem; max-width: 80rem; }
+  .h3d__subheading { margin: 0 auto; max-width: 56rem; opacity: .8; }
+  .h3d__product {
+    position: absolute;
+    z-index: 2;
+    left: 50%;
+    bottom: 3.2rem;
+    transform: translateX(-50%);
+    width: min(92%, 46rem);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.6rem;
+    padding: 1.2rem 1.2rem 1.2rem 2rem;
+    border-radius: 999px;
+    background: rgba(var(--color-background), .72);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+    transition: opacity .3s ease;
+  }
+  .h3d__product.is-switching { opacity: 0; }
+  .h3d__product-info { min-width: 0; text-align: left; }
+  .h3d__product-title {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .h3d__product-price { margin: .2rem 0 0; font-size: 1.4rem; }
+  .h3d__product-price s { opacity: .55; margin-left: .6rem; }
+  .h3d__product .button { flex-shrink: 0; min-height: 4.4rem; border-radius: 999px; }
+  .h3d__nav {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    width: 4.4rem;
+    height: 4.4rem;
+    border-radius: 50%;
+    border: 0;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    color: rgb(var(--color-foreground));
+    background: rgba(var(--color-background), .7);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+  .h3d__nav--prev { left: 2rem; }
+  .h3d__nav--next { right: 2rem; }
+  .h3d__nav svg { width: 1.6rem; height: 1.6rem; }
+  .h3d__list {
+    position: absolute !important;
+    width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+  .h3d__fallback { display: none; }
+  .no-js .h3d__fallback, .h3d.is-fallback .h3d__fallback {
+    display: flex;
+    position: absolute;
+    inset: auto 0 12rem;
+    justify-content: center;
+    gap: 1.6rem;
+    padding: 0 2rem;
+  }
+  .h3d__fallback img { width: 22%; max-width: 20rem; height: auto; border-radius: 1.6rem; }
+  @media screen and (max-width: 749px) {
+    .h3d__content { padding-top: 3.2rem; }
+    .h3d__nav { display: none; }
+    .h3d__product { bottom: 2rem; padding-left: 1.6rem; }
+    .h3d__product .button { padding: 0 1.6rem; min-width: 0; }
+  }
+</style>
+
+<section
+  id="Hero3d-{{ section.id }}"
+  class="h3d color-{{ section.settings.color_scheme }} gradient"
+  aria-roledescription="carousel"
+  aria-label="{{ section.settings.heading | default: 'Featured products' | escape }}"
+>
+  <canvas class="h3d__canvas" aria-hidden="true"></canvas>
+
+  <div class="h3d__content">
+    {%- if section.settings.eyebrow != blank -%}
+      <p class="h3d__eyebrow">{{ section.settings.eyebrow | escape }}</p>
+    {%- endif -%}
+    {%- if section.settings.heading != blank -%}
+      <h2 class="h3d__heading {{ section.settings.heading_size }}">{{ section.settings.heading | escape }}</h2>
+    {%- endif -%}
+    {%- if section.settings.subheading != blank -%}
+      <div class="h3d__subheading rte">{{ section.settings.subheading }}</div>
+    {%- endif -%}
+  </div>
+
+  <button type="button" class="h3d__nav h3d__nav--prev" data-h3d-prev aria-label="Previous product">
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3 5 8l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="h3d__nav h3d__nav--next" data-h3d-next aria-label="Next product">
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m6 3 5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div class="h3d__product" aria-live="polite">
+    <div class="h3d__product-info">
+      <p class="h3d__product-title" data-h3d-title></p>
+      <p class="h3d__product-price" data-h3d-price></p>
+    </div>
+    <a href="#" class="button button--primary" data-h3d-link>{{ section.settings.button_label | escape }}</a>
+  </div>
+
+  {%- comment -%} Product data (also serves screen readers / no-JS) {%- endcomment -%}
+  <ul class="h3d__list" data-h3d-list>
+    {%- if hero_collection != blank and hero_collection.products_count > 0 -%}
+      {%- for product in hero_collection.products limit: max_products -%}
+        {%- if product.featured_media -%}
+          <li
+            data-title="{{ product.title | escape }}"
+            data-url="{{ product.url }}"
+            data-image="{{ product.featured_media | image_url: width: 700 }}"
+            data-price="{{ product.price | money | escape }}"
+            data-compare="{% if product.compare_at_price > product.price %}{{ product.compare_at_price | money | escape }}{% endif %}"
+          >
+            <a href="{{ product.url }}">{{ product.title | escape }} – {{ product.price | money }}</a>
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+  </ul>
+
+  <noscript>
+    <div class="h3d__fallback">
+      {%- for product in hero_collection.products limit: 3 -%}
+        {%- if product.featured_media -%}
+          <a href="{{ product.url }}">{{ product.featured_media | image_url: width: 400 | image_tag: loading: 'lazy', alt: product.title }}</a>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </noscript>
+</section>
+
+<script>
+  (function () {
+    var root = document.getElementById('Hero3d-{{ section.id }}');
+    if (!root || root.dataset.h3dInit) return;
+    root.dataset.h3dInit = '1';
+
+    var canvas = root.querySelector('.h3d__canvas');
+    var ctx = canvas.getContext('2d');
+    var items = Array.prototype.map.call(root.querySelectorAll('[data-h3d-list] li'), function (li) {
+      var img = new Image();
+      img.decoding = 'async';
+      img.src = li.dataset.image;
+      return { title: li.dataset.title, url: li.dataset.url, price: li.dataset.price, compare: li.dataset.compare, img: img };
+    });
+
+    var card = root.querySelector('.h3d__product');
+    if (!items.length) { card.style.display = 'none'; root.querySelectorAll('.h3d__nav').forEach(function (b) { b.hidden = true; }); }
+
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var autoRotate = {{ section.settings.auto_rotate | json }} && !reduceMotion;
+    var accent = getComputedStyle(root).getPropertyValue('--h3d-accent').trim() || '#dad1bd';
+    var fg = getComputedStyle(root).getPropertyValue('--color-foreground').trim() || '18,18,18';
+
+    var W = 0, H = 0, dpr = 1;
+    var rotation = 0, target = 0, velocity = 0;
+    var mouseX = 0, mouseY = 0, tiltX = 0, tiltY = 0;
+    var step = items.length ? (Math.PI * 2) / items.length : 1;
+    var active = -1, visible = true, lastInteract = 0;
+
+    // Ambient 3D particles
+    var particles = [];
+    for (var p = 0; p < 70; p++) {
+      particles.push({ x: (Math.random() - .5) * 2.4, y: (Math.random() - .5) * 1.6, z: Math.random() * 2 - 1, s: Math.random() * 2 + .6 });
+    }
+
+    function resize() {
+      var r = root.getBoundingClientRect();
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = r.width; H = r.height;
+      canvas.width = W * dpr; canvas.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function setActive(i) {
+      if (i === active || !items[i]) return;
+      active = i;
+      var it = items[i];
+      card.classList.add('is-switching');
+      setTimeout(function () {
+        root.querySelector('[data-h3d-title]').textContent = it.title;
+        var priceEl = root.querySelector('[data-h3d-price]');
+        priceEl.textContent = it.price;
+        if (it.compare) { var s = document.createElement('s'); s.textContent = it.compare; priceEl.appendChild(s); }
+        root.querySelector('[data-h3d-link]').href = it.url;
+        root.querySelector('[data-h3d-link]').setAttribute('aria-label', '{{ section.settings.button_label | escape }}: ' + it.title);
+        card.classList.remove('is-switching');
+      }, 180);
+    }
+
+    function goTo(delta) {
+      target = Math.round(target / step) * step + delta * step;
+      lastInteract = performance.now();
+    }
+
+    function project(x, y, z) {
+      var fov = 1.6;
+      var scale = fov / (fov + z);
+      return { x: W / 2 + x * scale * W * 0.32, y: H * 0.56 + y * scale * H * 0.5, s: scale };
+    }
+
+    var hitboxes = [];
+
+    function draw(t) {
+      ctx.clearRect(0, 0, W, H);
+      tiltX += (mouseX - tiltX) * 0.06;
+      tiltY += (mouseY - tiltY) * 0.06;
+
+      // Glow behind the stage
+      var g = ctx.createRadialGradient(W / 2, H * 0.6, 10, W / 2, H * 0.6, Math.max(W, H) * 0.55);
+      g.addColorStop(0, hexA(accent, 0.55));
+      g.addColorStop(1, hexA(accent, 0));
+      ctx.fillStyle = g;
+      ctx.fillRect(0, 0, W, H);
+
+      // Particles
+      for (var i = 0; i < particles.length; i++) {
+        var pt = particles[i];
+        if (!reduceMotion) pt.y -= 0.0007 * (1.2 - pt.z * 0.4);
+        if (pt.y < -0.8) pt.y = 0.8;
+        var pp = project(pt.x + tiltX * 0.15 * (1 - pt.z), pt.y + tiltY * 0.1, pt.z + 1);
+        ctx.fillStyle = 'rgba(' + fg + ',' + (0.12 * pp.s + 0.04) + ')';
+        ctx.beginPath(); ctx.arc(pp.x, pp.y, pt.s * pp.s, 0, Math.PI * 2); ctx.fill();
+      }
+
+      if (!items.length) return;
+
+      // Floor ellipse
+      var floor = project(0, 0.34, 0);
+      ctx.save();
+      ctx.translate(floor.x, floor.y);
+      ctx.scale(1, 0.18);
+      var fg2 = ctx.createRadialGradient(0, 0, 0, 0, 0, W * 0.38);
+      fg2.addColorStop(0, 'rgba(' + fg + ',0.16)');
+      fg2.addColorStop(1, 'rgba(' + fg + ',0)');
+      ctx.fillStyle = fg2;
+      ctx.beginPath(); ctx.arc(0, 0, W * 0.38, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+
+      // Ring of product cards
+      var radius = items.length > 2 ? 1.05 : 0.8;
+      var cardSize = Math.min(W * (W < 750 ? 0.42 : 0.2), H * 0.38);
+      var list = items.map(function (it, idx) {
+        var a = idx * step - rotation;
+        var x = Math.sin(a) * radius + tiltX * 0.08;
+        var z = (1 - Math.cos(a)) * radius * 0.9;
+        var bob = reduceMotion ? 0 : Math.sin(t * 0.0012 + idx) * 0.015;
+        return { it: it, idx: idx, a: a, x: x, z: z, y: bob + tiltY * 0.05 };
+      }).sort(function (a, b) { return b.z - a.z; });
+
+      hitboxes = [];
+      var front = list[list.length - 1];
+      setActive(front.idx);
+
+      list.forEach(function (o) {
+        var pr = project(o.x, o.y, o.z);
+        var size = cardSize * pr.s;
+        var turn = Math.max(0.35, Math.abs(Math.cos(o.a))); // fake Y-rotation
+        var w = size * turn, h = size * 1.12;
+        var x = pr.x - w / 2, y = pr.y - h;
+        var depthAlpha = Math.max(0.25, 1 - o.z * 0.4);
+
+        ctx.save();
+        ctx.globalAlpha = depthAlpha;
+        // shadow
+        ctx.fillStyle = 'rgba(0,0,0,' + 0.18 * pr.s + ')';
+        ctx.beginPath(); ctx.ellipse(pr.x, pr.y + 6, w * 0.42, size * 0.05, 0, 0, Math.PI * 2); ctx.fill();
+        // card
+        ctx.shadowColor = 'rgba(0,0,0,.18)';
+        ctx.shadowBlur = 30 * pr.s;
+        ctx.shadowOffsetY = 14 * pr.s;
+        roundRect(x, y, w, h, 18 * pr.s);
+        ctx.fillStyle = '#ffffff';
+        ctx.fill();
+        ctx.shadowColor = 'transparent';
+        ctx.save();
+        ctx.clip();
+        if (o.it.img.complete && o.it.img.naturalWidth) {
+          var iw = o.it.img.naturalWidth, ih = o.it.img.naturalHeight;
+          var pad = 0.08 * w, bw = w - pad * 2, bh = h - pad * 2;
+          var sc = Math.min(bw / iw, bh / ih);
+          ctx.drawImage(o.it.img, x + (w - iw * sc) / 2, y + (h - ih * sc) / 2, iw * sc, ih * sc);
+        }
+        // glossy sheen
+        var sh = ctx.createLinearGradient(x, y, x + w, y + h);
+        sh.addColorStop(0, 'rgba(255,255,255,.35)');
+        sh.addColorStop(0.45, 'rgba(255,255,255,0)');
+        ctx.fillStyle = sh;
+        ctx.fillRect(x, y, w, h);
+        ctx.restore();
+        if (o === front) {
+          ctx.lineWidth = 2;
+          ctx.strokeStyle = accent;
+          roundRect(x, y, w, h, 18 * pr.s);
+          ctx.stroke();
+        }
+        ctx.restore();
+        hitboxes.push({ x: x, y: y, w: w, h: h, o: o });
+      });
+    }
+
+    function roundRect(x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function hexA(c, a) {
+      var m = /^#?([0-9a-f]{6})$/i.exec(c);
+      if (!m) return 'rgba(218,209,189,' + a + ')';
+      var n = parseInt(m[1], 16);
+      return 'rgba(' + (n >> 16) + ',' + ((n >> 8) & 255) + ',' + (n & 255) + ',' + a + ')';
+    }
+
+    var speed = {{ section.settings.rotate_speed }} * 0.00006;
+    var last = performance.now();
+    function loop(t) {
+      var dt = Math.min(t - last, 50); last = t;
+      if (visible) {
+        if (!dragging) {
+          if (autoRotate && t - lastInteract > 2500) target += speed * dt;
+          velocity *= 0.92;
+          target += velocity;
+          rotation += (target - rotation) * 0.08;
+        }
+        draw(t);
+      }
+      requestAnimationFrame(loop);
+    }
+
+    // Interaction
+    var dragging = false, startX = 0, startTarget = 0, moved = 0, lastX = 0;
+    canvas.addEventListener('pointerdown', function (e) {
+      dragging = true; moved = 0; startX = lastX = e.clientX; startTarget = target;
+      canvas.classList.add('is-dragging');
+    });
+    window.addEventListener('pointermove', function (e) {
+      var r = root.getBoundingClientRect();
+      mouseX = ((e.clientX - r.left) / r.width - 0.5) * 2;
+      mouseY = ((e.clientY - r.top) / r.height - 0.5) * 2;
+      if (!dragging) return;
+      var dx = e.clientX - startX;
+      moved = Math.max(moved, Math.abs(dx));
+      velocity = -(e.clientX - lastX) * 0.004;
+      lastX = e.clientX;
+      target = startTarget - dx * 0.006;
+      rotation += (target - rotation) * 0.35;
+      lastInteract = performance.now();
+    }, { passive: true });
+    window.addEventListener('pointerup', function (e) {
+      if (!dragging) return;
+      dragging = false;
+      canvas.classList.remove('is-dragging');
+      if (moved > 6) { velocity = 0; target = Math.round(target / step) * step; return; }
+      var r = canvas.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
+      for (var i = hitboxes.length - 1; i >= 0; i--) {
+        var hb = hitboxes[i];
+        if (px >= hb.x && px <= hb.x + hb.w && py >= hb.y && py <= hb.y + hb.h) {
+          if (hb.o.idx === active) { window.location.href = hb.o.it.url; }
+          else { var d = Math.round(Math.atan2(Math.sin(hb.o.a), Math.cos(hb.o.a)) / step); goTo(d); }
+          return;
+        }
+      }
+    });
+    root.querySelector('[data-h3d-prev]').addEventListener('click', function () { goTo(-1); });
+    root.querySelector('[data-h3d-next]').addEventListener('click', function () { goTo(1); });
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(root);
+    }
+    window.addEventListener('resize', resize);
+    resize();
+    requestAnimationFrame(loop);
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "3D Product Hero",
+  "tag": "div",
+  "class": "section-hero-3d",
+  "disabled_on": {
+    "groups": ["header", "footer", "custom.popup"]
+  },
+  "settings": [
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Products collection",
+      "info": "Product featured images are shown in the 3D ring."
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "min": 3,
+      "max": 12,
+      "step": 1,
+      "default": 7,
+      "label": "Number of products"
+    },
+    {
+      "type": "header",
+      "content": "Content"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Trending now"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Discover our best sellers"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "default": "h1",
+      "options": [
+        { "value": "h2", "label": "Small" },
+        { "value": "h1", "label": "Medium" },
+        { "value": "h0", "label": "Large" }
+      ]
+    },
+    {
+      "type": "richtext",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "<p>Drag to explore. Tap a product to shop.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Shop now"
+    },
+    {
+      "type": "header",
+      "content": "Animation"
+    },
+    {
+      "type": "checkbox",
+      "id": "auto_rotate",
+      "label": "Auto-rotate",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "rotate_speed",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "default": 4,
+      "label": "Rotation speed"
+    },
+    {
+      "type": "header",
+      "content": "Layout & colors"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "background-1"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent / glow color",
+      "default": "#dad1bd"
+    },
+    {
+      "type": "range",
+      "id": "desktop_height",
+      "min": 500,
+      "max": 1000,
+      "step": 10,
+      "unit": "px",
+      "default": 760,
+      "label": "Desktop height"
+    },
+    {
+      "type": "range",
+      "id": "mobile_height",
+      "min": 400,
+      "max": 900,
+      "step": 10,
+      "unit": "px",
+      "default": 620,
+      "label": "Mobile height"
+    }
+  ],
+  "presets": [
+    {
+      "name": "3D Product Hero"
+    }
+  ]
+}
+{% endschema %}

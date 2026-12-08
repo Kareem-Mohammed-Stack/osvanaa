@@ -1,0 +1,55 @@
+{%- comment -%}
+  Resolves a custom category image asset filename for a collection handle/title.
+  Usage: {% capture asset_name %}{% render 'orca-cat-asset', handle: collection.handle, title: collection.title %}{% endcapture %}
+{%- endcomment -%}
+{%- liquid
+  assign key = handle | default: '' | strip | downcase
+  assign title_key = title | default: '' | downcase
+  assign resolved = blank
+
+  case key
+    when 'nutritions', 'nutrition'
+      assign resolved = 'orca-cat-nutrition.jpg'
+    when 'kids', 'kids-baby'
+      assign resolved = 'orca-cat-kids.jpg'
+    when 'health', 'health-wellness'
+      assign resolved = 'orca-cat-health.jpg'
+    when 'electronics', 'electrics'
+      assign resolved = 'orca-cat-electronics.jpg'
+    when 'daily', 'daily-living'
+      assign resolved = 'orca-cat-daily.jpg'
+    when 'cosmatics', 'cosmetics'
+      assign resolved = 'orca-cat-cosmetics.jpg'
+    when 'accessories'
+      assign resolved = 'orca-cat-accessories.jpg'
+    when 'pets'
+      assign resolved = 'orca-cat-pets.jpg'
+    when 'best-sellers'
+      assign resolved = 'orca-cat-best-sellers.jpg'
+    when 'new-arrivals'
+      assign resolved = 'orca-cat-new-arrivals.jpg'
+    else
+      if title_key contains 'nutrition' or title_key contains 'supplement'
+        assign resolved = 'orca-cat-nutrition.jpg'
+      elsif title_key contains 'kid' or title_key contains 'baby'
+        assign resolved = 'orca-cat-kids.jpg'
+      elsif title_key contains 'health' or title_key contains 'wellness'
+        assign resolved = 'orca-cat-health.jpg'
+      elsif title_key contains 'electronic' or title_key contains 'electric'
+        assign resolved = 'orca-cat-electronics.jpg'
+      elsif title_key contains 'daily'
+        assign resolved = 'orca-cat-daily.jpg'
+      elsif title_key contains 'cosmetic' or title_key contains 'beauty'
+        assign resolved = 'orca-cat-cosmetics.jpg'
+      elsif title_key contains 'accessor'
+        assign resolved = 'orca-cat-accessories.jpg'
+      elsif title_key contains 'pet'
+        assign resolved = 'orca-cat-pets.jpg'
+      elsif title_key contains 'best' or title_key contains 'seller'
+        assign resolved = 'orca-cat-best-sellers.jpg'
+      elsif title_key contains 'new' or title_key contains 'arrival'
+        assign resolved = 'orca-cat-new-arrivals.jpg'
+      endif
+  endcase
+-%}
+{{- resolved -}}

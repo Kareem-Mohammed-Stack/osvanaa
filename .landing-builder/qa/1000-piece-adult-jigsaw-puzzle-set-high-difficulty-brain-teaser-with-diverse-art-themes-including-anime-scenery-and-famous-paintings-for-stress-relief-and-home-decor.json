@@ -1,0 +1,96 @@
+{
+  "handle": "1000-piece-adult-jigsaw-puzzle-set-high-difficulty-brain-teaser-with-diverse-art-themes-including-anime-scenery-and-famous-paintings-for-stress-relief-and-home-decor",
+  "suffix": "lp-1000-piece-adult-jigsaw-puzzle-set-high-difficulty-brain",
+  "url": "http://127.0.0.1:9292/products/1000-piece-adult-jigsaw-puzzle-set-high-difficulty-brain-teaser-with-diverse-art-themes-including-anime-scenery-and-famous-paintings-for-stress-relief-and-home-decor?view=lp-1000-piece-adult-jigsaw-puzzle-set-high-difficulty-brain",
+  "at": "2026-12-06T12:30:56.336Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "1000 Piece Adult Jigsaw Puzzle Set - High Difficulty Brain Teaser with Diverse Art Themes Including Anime Scenery and Famous Paintings for Stress Relief and Home Decor",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          23,
+          34,
+          25,
+          31
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 63,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "1000 Piece Adult Jigsaw Puzzle Set - High Difficulty Brain Teaser with Diverse Art Themes Including Anime Scenery and Famous Paintings for Stress Relief and Home Decor",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          23,
+          34,
+          25,
+          31
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 63,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "45187236528206",
+    "after": "45187238559822",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "45187238559822",
+    "submitted": "45187238559822",
+    "requests": 1
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "handle": "cat-petting-gloves-with-rubber-bristles-for-removing-loose-fur-and-grooming-pets",
+  "suffix": "lp-cat-petting-gloves-with-rubber-bristles-for-removing-loos",
+  "url": "http://127.0.0.1:9292/products/cat-petting-gloves-with-rubber-bristles-for-removing-loose-fur-and-grooming-pets?view=lp-cat-petting-gloves-with-rubber-bristles-for-removing-loos",
+  "at": "2026-12-06T12:47:28.236Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Cat Petting Gloves with Rubber Bristles for Removing Loose Fur and Grooming Pets",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          29,
+          29,
+          25,
+          24
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Cat Petting Gloves with Rubber Bristles for Removing Loose Fur and Grooming Pets",
+      "h1": 1,
+      "plSections": 7,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          29,
+          29,
+          25,
+          24
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "45187195273294",
+    "after": "45187195306062",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "45187195306062",
+    "submitted": "45187195306062",
+    "requests": 1
+  }
+}

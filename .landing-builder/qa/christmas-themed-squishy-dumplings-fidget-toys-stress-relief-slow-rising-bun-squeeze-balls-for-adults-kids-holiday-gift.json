@@ -1,0 +1,90 @@
+{
+  "handle": "christmas-themed-squishy-dumplings-fidget-toys-stress-relief-slow-rising-bun-squeeze-balls-for-adults-kids-holiday-gift",
+  "suffix": "lp-christmas-themed-squishy-dumplings-fidget-toys-stress-rel",
+  "url": "http://127.0.0.1:9292/products/christmas-themed-squishy-dumplings-fidget-toys-stress-relief-slow-rising-bun-squeeze-balls-for-adults-kids-holiday-gift?view=lp-christmas-themed-squishy-dumplings-fidget-toys-stress-rel",
+  "at": "2026-12-06T13:02:34.159Z",
+  "pass": false,
+  "issues": [
+    "desktop: only 0 landing sections rendered",
+    "desktop: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)",
+    "mobile: only 0 landing sections rendered",
+    "mobile: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Christmas Themed Squishy Dumplings Fidget Toys Stress Relief Slow Rising Bun Squeeze Balls for Adults Kids Holiday Gift",
+      "h1": 1,
+      "plSections": 0,
+      "benefits": 0,
+      "bbLists": 0,
+      "bbLayout": {
+        "oneColumn": false,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": []
+      },
+      "ugcSections": 0,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 0,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 5,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 0,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Christmas Themed Squishy Dumplings Fidget Toys Stress Relief Slow Rising Bun Squeeze Balls for Adults Kids Holiday Gift",
+      "h1": 1,
+      "plSections": 0,
+      "benefits": 0,
+      "bbLists": 0,
+      "bbLayout": {
+        "oneColumn": false,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": []
+      },
+      "ugcSections": 0,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 0,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 5,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 0,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "variantSwitch": {
+    "before": "45187253436494",
+    "after": "45187253567566",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "45187253567566",
+    "submitted": "45187253567566",
+    "requests": 1
+  }
+}

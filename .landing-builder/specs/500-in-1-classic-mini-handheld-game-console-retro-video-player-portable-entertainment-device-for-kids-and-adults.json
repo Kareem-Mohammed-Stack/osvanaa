@@ -1,0 +1,317 @@
+{
+  "handle": "500-in-1-classic-mini-handheld-game-console-retro-video-player-portable-entertainment-device-for-kids-and-adults",
+  "suffix": "lp-500-in-1-classic-mini-handheld-game-console-retro-video-p",
+  "badge": "500 games pre-loaded · 5 macaron colors",
+  "benefits": [
+    [
+      "ball",
+      "500 retro games pre-loaded"
+    ],
+    [
+      "battery",
+      "USB-rechargeable built-in battery"
+    ],
+    [
+      "ruler",
+      "Pocket-size, 115 x 75 x 20 mm"
+    ],
+    [
+      "smile",
+      "Single or two-player version"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "centered",
+        "color_scheme": "background-2",
+        "eyebrow": "Mini handheld console",
+        "heading": "Your retro game library, in one pocket-size console",
+        "text": "Five hundred classic-style games come pre-loaded on an 8-bit system, so there is nothing to download. Pick single or double, then choose one of five pastel colors.",
+        "cta_label": "Choose version and color",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Five macaron-colored handheld consoles in pink, blue, green, gray and yellow, each showing a platform game"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "500",
+            "label": "games included"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "180 g",
+            "label": "net weight"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "5",
+            "label": "pastel colors"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "solid",
+        "columns": "3",
+        "color_scheme": "background-1",
+        "eyebrow": "What you get",
+        "heading": "Simple to start, easy to carry"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "ball",
+            "title": "Pre-loaded library",
+            "text": "500 classic retro games on board, with no downloads needed."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "battery",
+            "title": "Rechargeable",
+            "text": "A built-in battery charges over USB, so there are no disposable batteries to swap."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "move",
+            "title": "Made to travel",
+            "text": "The compact, lightweight body slips into a pocket for trips and commutes."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "smile",
+            "title": "Two-player option",
+            "text": "The Double version includes a second handle for two players at once."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "puzzle",
+            "title": "Easy controls",
+            "text": "An 8-bit operating system with simple controls that work out of the box."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkles",
+            "title": "Pastel colors",
+            "text": "Choose from macaron pink, green, blue, gray or yellow."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "accent-2",
+        "eyebrow": "Single or double",
+        "heading": "Pick the version that fits how you play",
+        "text": "The Default version is a single console. The Double version adds a second handle so two people can play multiplayer games at the same time.",
+        "cta_label": "Choose your version",
+        "product_image_index": 3,
+        "image_alt": "Pink handheld game console with a platform game on its screen and a directional pad and round buttons"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Single Default or Double With Handle"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Five macaron colors"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Compact 115 x 75 x 20 mm body"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "inverse",
+        "specs_heading": "Console specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Dimensions",
+            "value": "115 x 75 x 20 mm"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Net weight",
+            "value": "180 g"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Operating system",
+            "value": "8-bit retro system"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Memory",
+            "value": "1 GB"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Game count",
+            "value": "500 games"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Interfaces",
+            "value": "USB charging port, AV output"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Power",
+            "value": "Built-in rechargeable battery"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Colors",
+            "value": "Macaron pink, green, blue, gray, yellow"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Versions",
+            "value": "Single (no handle) or Double (with handle)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 console, 1 AV cable, 1 USB charging cable, 1 user manual"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "The games are pre-loaded, so nothing needs to be downloaded."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Choose the Double version if two people want to play together."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "TV display uses the wired AV output with the included AV cable."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Before you order",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Ready for a round?",
+        "cta_text": "Choose your version and color, then add the console to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose version and color"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Do I need to download games?",
+            "answer": "<p>No. The 500 games are pre-loaded on the console.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How do I charge it?",
+            "answer": "<p>It has a built-in rechargeable battery that charges through the USB charging port. A USB charging cable is included.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is the difference between Single and Double?",
+            "answer": "<p>Double includes a second handle so two players can play at the same time. Default is a single console.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Can I show the games on a TV?",
+            "answer": "<p>The console has an AV output interface and the box includes an AV cable for TV display.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

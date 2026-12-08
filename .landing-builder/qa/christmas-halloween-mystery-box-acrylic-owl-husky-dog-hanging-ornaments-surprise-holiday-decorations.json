@@ -1,0 +1,93 @@
+{
+  "handle": "christmas-halloween-mystery-box-acrylic-owl-husky-dog-hanging-ornaments-surprise-holiday-decorations",
+  "suffix": "lp-christmas-halloween-mystery-box-acrylic-owl-husky-dog-han",
+  "url": "http://127.0.0.1:9292/products/christmas-halloween-mystery-box-acrylic-owl-husky-dog-hanging-ornaments-surprise-holiday-decorations?view=lp-christmas-halloween-mystery-box-acrylic-owl-husky-dog-han",
+  "at": "2026-12-06T12:58:39.734Z",
+  "pass": false,
+  "issues": [
+    "desktop: H1 count 2",
+    "desktop: only 0 landing sections rendered",
+    "desktop: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)",
+    "note: variant id unchanged after clicking options (may be same variant or unavailable combo)",
+    "mobile: H1 count 2",
+    "mobile: only 0 landing sections rendered",
+    "mobile: buy-box benefits 0 in 0 list(s) (need exactly 4 in one ul.pl-bb)"
+  ],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Christmas Halloween Mystery Box Acrylic Owl Husky Dog Hanging Ornaments Surprise Holiday Decorations",
+      "h1": 2,
+      "plSections": 0,
+      "benefits": 0,
+      "bbLists": 0,
+      "bbLayout": {
+        "oneColumn": false,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": []
+      },
+      "ugcSections": 0,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 0,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 0,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "Christmas Halloween Mystery Box Acrylic Owl Husky Dog Hanging Ornaments Surprise Holiday Decorations",
+      "h1": 2,
+      "plSections": 0,
+      "benefits": 0,
+      "bbLists": 0,
+      "bbLayout": {
+        "oneColumn": false,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": []
+      },
+      "ugcSections": 0,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 0,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 2,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 0,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "variantSwitch": {
+    "before": "45187183181902",
+    "after": "45187183181902",
+    "changed": false
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "45187183181902",
+    "submitted": "45187183181902",
+    "requests": 1
+  }
+}

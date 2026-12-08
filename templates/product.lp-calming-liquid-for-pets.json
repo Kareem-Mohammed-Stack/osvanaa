@@ -1,0 +1,688 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "breadcrumbs_mhcn3t": {
+          "type": "breadcrumbs",
+          "settings": {
+            "title_home": "Home",
+            "padding_top": 0,
+            "padding_top_mb": 0,
+            "padding_bottom": 0,
+            "margin_top": 0,
+            "margin_bottom": 0
+          }
+        },
+        "title_JizAxD": {
+          "type": "title",
+          "settings": {
+            "title_size": 28,
+            "title_height": 120,
+            "text_transform": "none"
+          }
+        },
+        "description_7rxnqF": {
+          "type": "description",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_style": "price",
+            "price_size": 20,
+            "badge_text_1": 13,
+            "price_first": false,
+            "badge_bg_1": "#d10000",
+            "badge_price_1": "#ffffff",
+            "price_size_2": 1,
+            "badge_price": "#8b8d8f",
+            "price_bold_2": false,
+            "sale_price_color": "#575548",
+            "regular_price_color": "#212121",
+            "price_bold": true,
+            "badge_hide": false,
+            "taxes_hide": false,
+            "shipping_hide": false,
+            "padding_top": 4,
+            "padding_bottom": 4
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "label_style": "body",
+            "font_size": 14,
+            "font_style": "normal",
+            "swatchType": "color",
+            "optionName": "Color",
+            "swatchStyle": "round",
+            "swatchSize": 30,
+            "swatchHeight": 30,
+            "size_trigger": "pl-no-size-chart",
+            "chart_id": "Size Chart",
+            "size_page": ""
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {
+            "enable_quantity_discounts": false,
+            "headline": "BUNDLE & SAVE",
+            "txt_size_head_qb": 18,
+            "sub_headline": "This offer is for limited time only",
+            "txt_size_subhead_qb": 12,
+            "background_top_qb": "#ffffff",
+            "background_top_text_qb": "#212121",
+            "background_qb": "#ffffff",
+            "border_qb": "#000000",
+            "check_bg_qb": "#e9ecef",
+            "check_border_qb": "#000000",
+            "check_dot": "#000000",
+            "hover_bg_qb": "#ffffff",
+            "hover_border_qb": "#000000",
+            "badge_qb": "#000000",
+            "badge_qb_text": "#ffffff",
+            "compare_price": "#000000",
+            "qb_border_wd": 2,
+            "qb_border": 4,
+            "padding_top": 20,
+            "padding_bottom": 20,
+            "preselected": "option_1",
+            "display_badge": "none",
+            "badge_text": "Most Popular",
+            "option_1_quantity": 1,
+            "option_1_label": "",
+            "option_1_benefit": "",
+            "option_1_caption": "You save [amount]",
+            "option_1_discount_type": "none",
+            "option_1_percentage_off": 0,
+            "option_1_fixed_amount_off": "0",
+            "option_2_quantity": 2,
+            "option_2_label": "",
+            "option_2_benefit": "",
+            "option_2_caption": "Only [item_price] per Item",
+            "option_2_discount_type": "none",
+            "option_2_percentage_off": 0,
+            "option_2_fixed_amount_off": "0",
+            "option_3_quantity": 3,
+            "option_3_label": "",
+            "option_3_benefit": "",
+            "option_3_caption": "You save [amount]",
+            "option_3_discount_type": "none",
+            "option_3_percentage_off": 0,
+            "option_3_fixed_amount_off": "0",
+            "option_4_quantity": 4,
+            "option_4_label": "",
+            "option_4_benefit": "",
+            "option_4_caption": "You save [amount]",
+            "option_4_discount_type": "none",
+            "option_4_percentage_off": 0,
+            "option_4_fixed_amount_off": "0"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_full_button": true,
+            "lm_main_button": "#dad1bd",
+            "lm_main_button_gr": "",
+            "lm_main_text": "#575548",
+            "lm_button_animation": "soft",
+            "show_gift_card_recipient": true,
+            "skip_cart": false,
+            "cart_text": ""
+          }
+        },
+        "auto_tabs_epeaKh": {
+          "type": "auto_tabs",
+          "disabled": true,
+          "settings": {
+            "tabs_color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+            "compact": false,
+            "auto_tab_heading": 13,
+            "padding_top": 16,
+            "padding_bottom": 16
+          }
+        },
+        "ad4a2bc2-8dd2-4105-9923-5bd7d66f77f3": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "color_scheme": "background-1",
+            "icon_font_size": 11,
+            "icon_1": "box",
+            "heading_1": "<strong>FREE SHIPPING GLOBALLY</strong>",
+            "icon_2": "return",
+            "heading_2": "<strong>14 DAY RETURNS</strong>",
+            "icon_3": "chat_bubble",
+            "heading_3": "<strong>Reply Within 24 Hours</strong>"
+          }
+        },
+        "collapsible_description_wCwPnq": {
+          "type": "collapsible_description",
+          "settings": {
+            "heading": "Description",
+            "icon": "none",
+            "content": "",
+            "page": ""
+          }
+        },
+        "eb02bfdc-836f-40fa-bc36-a93ccbb6f998": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Customer Service",
+            "icon": "none",
+            "content": "<p>Need help? Our friendly team is just an email away.<br/><a href=\"mailto:info@ebin-stores.com\">info@ebin-stores.com</a></p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_myYwqV": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Shipping Policy",
+            "icon": "none",
+            "content": "<p>Shipping takes around 14 business days. All orders include tracked shipping.</p>",
+            "page": ""
+          }
+        },
+        "d3e392fa-572e-4895-a7d3-dd12277627ff": {
+          "type": "collapsible_tab",
+          "settings": {
+            "open_first_collapsible_row": false,
+            "heading": "Return Policy",
+            "icon": "none",
+            "content": "<p>Your satisfaction is our priority. Return within 14 days.</p>",
+            "page": ""
+          }
+        },
+        "pl_badge": {
+          "type": "text",
+          "settings": {
+            "text": "Plug-in diffuser · Unscented or scented · US, EU, or UK",
+            "text_style": "body"
+          }
+        },
+        "pl_benefits": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'petovaa-pl-benefits', items: 'home|Plug-in diffuser for the room;;droplet|48 ml bottle on the label;;wind|Unscented or scented liquid;;pin|US, EU, or UK plug options' %}"
+          }
+        }
+      },
+      "block_order": [
+        "breadcrumbs_mhcn3t",
+        "title_JizAxD",
+        "pl_badge",
+        "pl_benefits",
+        "description_7rxnqF",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "auto_tabs_epeaKh",
+        "ad4a2bc2-8dd2-4105-9923-5bd7d66f77f3",
+        "collapsible_description_wCwPnq",
+        "eb02bfdc-836f-40fa-bc36-a93ccbb6f998",
+        "collapsible_tab_myYwqV",
+        "d3e392fa-572e-4895-a7d3-dd12277627ff"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "show_feature_media": false,
+        "color_scheme": "",
+        "show_container": true,
+        "container_radius": 10,
+        "container_padding": 30,
+        "container_color": "#ffffff",
+        "container_border_color": "#e5e5e5",
+        "container_text": "",
+        "container_text_bg": "#212121",
+        "container_text_txt": "#ffffff",
+        "show_container_mb": true,
+        "container_padding_mb": 20,
+        "container_radius_mb": 8,
+        "container_color_mb": "#ffffff",
+        "container_border_color_mb": "#e5e5e5",
+        "media_size": "medium",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail",
+        "thumbnail_size": 70,
+        "thumbnail_radius": 4,
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "show_full_image": true,
+        "first_image_size": 100,
+        "second_image_size": 0,
+        "hide_variants": true,
+        "enable_video_looping": true,
+        "padding_top": 8,
+        "padding_bottom": 76,
+        "padding_top_mb": 0,
+        "padding_bottom_mb": 36
+      }
+    },
+    "pl_01_hero": {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "color_scheme": "accent-2",
+        "eyebrow": "Pheromone diffuser",
+        "heading": "A plug-in bottle, not a dropper.",
+        "text": "This is a wall diffuser with a bottle of liquid the manufacturer calls a calming pheromone refill. Choose a dog-style white duck unit or a cat-style unit, a US, EU, or UK plug, and unscented or scented liquid. It is not a medicine. Check with your vet before use.",
+        "cta_label": "Choose plug and size",
+        "note": "Specifications are provided by the manufacturer. The 48 ml and 30-day notes are printed on the product photos.",
+        "product_image_index": 8,
+        "image_alt": "White duck-shaped plug-in diffuser with a blue 48 ml calming pheromone bottle attached, next to a spare bottle and a blue retail box",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "48 ml",
+            "label": "bottle size on the label"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "3 plugs",
+            "label": "US, EU, and UK options"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "value": "2 scents",
+            "label": "unscented or scented"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "pl_02_image_text": {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "color_scheme": "background-1",
+        "image_position": "left",
+        "eyebrow": "What you plug in",
+        "heading": "Diffuser head plus a refill bottle.",
+        "text": "Kit options include the diffuser and one or more liquid bottles. Separate options are refill bottles only (1, 3, or 6). Read the variant name so you know whether a plug unit is included.",
+        "cta_label": "Check the variant name",
+        "product_image_index": 13,
+        "image_alt": "White plug-in diffuser head with a square UK-style plug, shown with two blue 48 ml calming pheromone bottles and a blue box",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "bullet_1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Dog design: white duck shape"
+          }
+        },
+        "bullet_2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Cat design: white chick or duck shape"
+          }
+        },
+        "bullet_3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Product photos label a refill as 30 days"
+          }
+        }
+      },
+      "block_order": [
+        "bullet_1",
+        "bullet_2",
+        "bullet_3"
+      ]
+    },
+    "pl_03_specs": {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "color_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "specs_heading": "What the listing specifies",
+        "footnote": "Specifications are provided by the manufacturer. Bottle volume and the 30-day note come from text printed on the product photos.",
+        "notes_heading": "Before you use it",
+        "padding_top": 64,
+        "padding_bottom": 64
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Product type",
+            "value": "Pet calming diffuser liquid"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "How it is used",
+            "value": "Plug-in diffuser, not an oral liquid"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Liquid",
+            "value": "Described as synthetic pheromones; unscented or scented"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Bottle label",
+            "value": "48 ml; photos also say 30-day refill"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Plug types",
+            "value": "US flat, EU round, UK square"
+          }
+        },
+        "spec_6": {
+          "type": "spec",
+          "settings": {
+            "label": "Set sizes",
+            "value": "1-bottle, 2-bottle, or 4-bottle kits"
+          }
+        },
+        "spec_7": {
+          "type": "spec",
+          "settings": {
+            "label": "Refills only",
+            "value": "1, 3, or 6 bottles, depending on the option"
+          }
+        },
+        "spec_8": {
+          "type": "spec",
+          "settings": {
+            "label": "Shapes",
+            "value": "Dog: white duck. Cat: white chick or duck"
+          }
+        },
+        "spec_9": {
+          "type": "spec",
+          "settings": {
+            "label": "In a kit",
+            "value": "Diffuser, liquid bottle or bottles, user manual"
+          }
+        },
+        "note_10": {
+          "type": "note",
+          "settings": {
+            "text": "The manufacturer describes the liquid as something to use during travel, vet visits, or changes at home. This page does not claim it treats, cures, or prevents any condition."
+          }
+        },
+        "note_11": {
+          "type": "note",
+          "settings": {
+            "text": "Check with your vet before use, especially if your pet is ill, on medication, or already under a behavior plan."
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5",
+        "spec_6",
+        "spec_7",
+        "spec_8",
+        "spec_9",
+        "note_10",
+        "note_11"
+      ]
+    },
+    "pl_04_steps": {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "color_scheme": "inverse",
+        "eyebrow": "How to choose",
+        "heading": "Match the plug, then the bottle count.",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Pick dog or cat styling",
+            "text": "Dog options are the white duck shape. Cat options are the white chick or duck shape."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Match your outlet",
+            "text": "Choose a US flat plug, an EU round plug, or a UK square plug. Refill-only options do not include a diffuser."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Choose unscented or scented",
+            "text": "Both are listed. The description calls out a fragrance-free option for sensitive pets."
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "title": "Plug in and follow the manual",
+            "text": "Kits include a user manual. Ask your vet whether a pheromone diffuser is appropriate for your pet."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ]
+    },
+    "pl_05_features": {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "color_scheme": "background-1",
+        "eyebrow": "From the product description",
+        "heading": "A room diffuser with swap-in bottles.",
+        "text": "Wording here stays with the listing. It does not add medical results.",
+        "columns": "3",
+        "padding_top": 60,
+        "padding_bottom": 60
+      },
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "home",
+            "title": "Plug-in unit",
+            "text": "The diffuser plugs into a wall outlet. Plug shape depends on the variant you select."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "droplet",
+            "title": "Refillable bottle",
+            "text": "The listing says the unit works with replacement liquid bottles. Photos show a 48 ml bottle."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "icon": "wind",
+            "title": "Two fragrance options",
+            "text": "Choose unscented or scented. The description highlights a fragrance-free variant."
+          }
+        },
+        "feature_4": {
+          "type": "feature",
+          "settings": {
+            "icon": "paw",
+            "title": "Dog or cat styling",
+            "text": "White duck for the dog design. White chick or duck shape for the cat design."
+          }
+        },
+        "feature_5": {
+          "type": "feature",
+          "settings": {
+            "icon": "layers",
+            "title": "Kits or refills",
+            "text": "Sets come as 1, 2, or 4 bottles with a diffuser. Refill options are 1, 3, or 6 bottles."
+          }
+        },
+        "feature_6": {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Listed uses",
+            "text": "The manufacturer mentions travel, vet visits, and changes at home. Check with your vet first."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3",
+        "feature_4",
+        "feature_5",
+        "feature_6"
+      ]
+    },
+    "pl_06_faq_cta": {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Questions before you plug it in",
+        "cta_scheme": "background-2",
+        "cta_heading": "Pick the plug that fits your wall.",
+        "cta_text": "US, EU, or UK diffuser kits, plus refill-only bottle options. Unscented and scented are both listed.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Choose your option",
+        "padding_top": 64,
+        "padding_bottom": 72
+      },
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "Is this something I give my pet by mouth?",
+            "answer": "<p>No. The listing describes a plug-in diffuser and refill bottles, not an oral liquid.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "Does every option include the diffuser?",
+            "answer": "<p>No. Options named as 1, 3, or 6 bottles are refills. Kit options include the diffuser, the liquid bottle or bottles, and a user manual. Check the variant name.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "Which plug should I order?",
+            "answer": "<p>US flat plug, EU round plug, or UK square plug. Pick the one that matches your outlets.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Is there an unscented version?",
+            "answer": "<p>Yes. The taste option is Unscented or Scented, and the description calls out a fragrance-free variant.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "Will this treat anxiety or stop problem behavior?",
+            "answer": "<p>This page does not make that claim. The manufacturer describes synthetic pheromones for travel, vet visits, or environmental changes. Check with your vet before use.</p>"
+          }
+        },
+        "faq_6": {
+          "type": "faq",
+          "settings": {
+            "question": "How much liquid is in a bottle?",
+            "answer": "<p>The bottle in the product photos is labeled 48 ml, and those photos also say 30-day refill. The written description does not repeat those figures.</p>"
+          }
+        },
+        "policies_7": {
+          "type": "policies",
+          "settings": {
+            "question": "How do shipping and returns work?",
+            "answer": "For the full details, see our {shipping_policy} and {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "faq_6",
+        "policies_7"
+      ]
+    },
+    "pl_07_ugc_videos": {
+      "type": "pl-ugc-videos",
+      "settings": {}
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "You may also like",
+        "heading_size": "h2",
+        "collection_text_alignment": "center",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "background-1",
+        "image_ratio": "portrait",
+        "image_no_crop": true,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_desc": true,
+        "quick_desc_legth": 90,
+        "quick_desc_size": 13,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pl_01_hero",
+    "pl_02_image_text",
+    "pl_03_specs",
+    "pl_04_steps",
+    "pl_05_features",
+    "pl_06_faq_cta",
+    "pl_07_ugc_videos",
+    "related-products"
+  ]
+}

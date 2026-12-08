@@ -1,0 +1,249 @@
+{
+  "handle": "childrens-kinetic-sand-play-kit-with-sandbox-tray-molds-and-construction-toys-indoor-sensory-activity-gift",
+  "suffix": "lp-childrens-kinetic-sand-play-kit-with-sandbox-tray-molds-a",
+  "badge": "Sandbox tray, molds and 4 construction vehicles",
+  "benefits": [
+    [
+      "box",
+      "Tray doubles as storage"
+    ],
+    [
+      "layers",
+      "73 or 99 pieces, 2 or 4 lb of sand"
+    ],
+    [
+      "hand",
+      "Sand that does not stick to hands"
+    ],
+    [
+      "smile",
+      "For ages 4 to 14"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "accent-2",
+        "eyebrow": "Indoor sand play",
+        "heading": "A construction site on your tabletop",
+        "text": "A dual-use sandbox tray holds the sand while children sculpt, dig and build with molds, tools and four construction vehicles. When playtime ends, the tray stores the kit.",
+        "cta_label": "Choose your kit",
+        "product_image_index": 3,
+        "image_alt": "Child playing with orange sandbox tray, sand castles and toy construction vehicles"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Dual-use storage sandbox tray"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Molds and tools: 67 pieces in the 73-piece set, 93 in the 99-piece set"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "4 construction toy vehicles"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "background-1",
+        "specs_heading": "Kit contents and details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Silica sand (kinetic sand)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Sand weight",
+            "value": "2 lb in the 73-piece set, 4 lb in the 99-piece set"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Molds and tools",
+            "value": "67 pieces in the 73-piece set, 93 in the 99-piece set"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Vehicles",
+            "value": "4 construction toy vehicles"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Sand colors",
+            "value": "Natural beige, pink, blue"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Age range",
+            "value": "4-6 years, 7-14 years"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "White box"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 sand kit, 1 sandbox tray, 1 set of molds and tools, 4 vehicles, 1 instruction manual"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Pick the sand color and set size in the Specifications option."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "A Space Sand refill is also offered in the options."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "solid",
+        "columns": "3",
+        "color_scheme": "inverse",
+        "eyebrow": "Why it works",
+        "heading": "Sand that holds a shape and flows like liquid"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Tidy to handle",
+            "text": "Described as not sticking to hands or clothes, which helps keep the play area clean."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "layers",
+            "title": "Shapes hold, then pour",
+            "text": "The sand keeps its shape when compressed and flows when poured."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "puzzle",
+            "title": "Skill-building play",
+            "text": "Sculpting and building support fine motor skills, creativity and visual perception."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "centered",
+        "color_scheme": "background-1",
+        "eyebrow": "Sets and refills",
+        "heading": "Choose the set size that suits your play space",
+        "text": "The 73-piece set comes with 2 lb of sand and the 99-piece set with 4 lb. Both come in natural, pink or blue sand, and a Space Sand refill is available too.",
+        "cta_label": "Choose your kit",
+        "product_image_index": 5,
+        "image_alt": "Original color sand family edition showing the tray, molds, flags and construction vehicles in the 99-piece set"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Sand play questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Start building in the sandbox",
+        "cta_text": "Pick the sand color and set size, then add the kit to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your kit"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is the sand made of?",
+            "answer": "<p>The manufacturer lists silica sand and describes it as safe and non-toxic for indoor play.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is the difference between the 73-piece and 99-piece sets?",
+            "answer": "<p>The 73-piece set has 2 lb of sand and 67 molds and tools. The 99-piece set has 4 lb of sand and 93 molds and tools.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Does it include a tray?",
+            "answer": "<p>Yes. A dual-use storage sandbox tray is part of the kit.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What ages is it for?",
+            "answer": "<p>The listed age ranges are 4 to 6 years and 7 to 14 years.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

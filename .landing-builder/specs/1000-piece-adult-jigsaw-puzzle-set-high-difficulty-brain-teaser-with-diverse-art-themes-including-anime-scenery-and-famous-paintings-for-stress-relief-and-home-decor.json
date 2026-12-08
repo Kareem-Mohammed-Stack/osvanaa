@@ -1,0 +1,304 @@
+{
+  "handle": "1000-piece-adult-jigsaw-puzzle-set-high-difficulty-brain-teaser-with-diverse-art-themes-including-anime-scenery-and-famous-paintings-for-stress-relief-and-home-decor",
+  "suffix": "lp-1000-piece-adult-jigsaw-puzzle-set-high-difficulty-brain",
+  "badge": "1,000 pieces · 63 designs to choose from",
+  "benefits": [
+    [
+      "puzzle",
+      "1,000 pieces per puzzle"
+    ],
+    [
+      "brush",
+      "Art themes from Van Gogh to Venice"
+    ],
+    [
+      "clock",
+      "About 5 hours to assemble"
+    ],
+    [
+      "gift",
+      "Color box packaging for gifting"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "inverse",
+        "eyebrow": "Adult jigsaw puzzle",
+        "heading": "A slow, screen-free evening project",
+        "text": "Each set holds 1,000 die-cut paper pieces and a reference poster, so you can work from the finished picture. Choose your artwork from the Color option: starry skies, canal towns, snowy villages and more.",
+        "cta_label": "Choose your design",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Starry Sky jigsaw puzzle color box showing the swirling night painting and the 1000 pieces label"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "1,000",
+            "label": "pieces"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "~5 hrs",
+            "label": "estimated assembly"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "14+",
+            "label": "recommended age"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "square",
+        "color_scheme": "accent-2",
+        "eyebrow": "In your hands",
+        "heading": "Pieces cut to lock together cleanly",
+        "text": "The puzzle is made from durable paper with precise die-cutting. That helps each piece interlock smoothly and keeps dust to a minimum while you build.",
+        "cta_label": "Pick your artwork",
+        "product_image_index": 1,
+        "image_alt": "A hand holding a pile of blue starry-night jigsaw pieces over a partly built puzzle"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Flat jigsaw puzzle, 1,000 pieces"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Reference poster included in the box"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Suggested for ages 14 and up"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "rows",
+        "columns": "2",
+        "color_scheme": "background-1",
+        "eyebrow": "Why people puzzle",
+        "heading": "Quiet, absorbing and easy to share",
+        "text": "The description highlights six things this puzzle set is built around."
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "puzzle",
+            "title": "High-difficulty challenge",
+            "text": "1,000 pieces for adults who want a satisfying, engaged assembly session."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "brush",
+            "title": "Varied art themes",
+            "text": "Anime-style scenes, famous paintings, landscapes and festive patterns to suit different tastes."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "smile",
+            "title": "Relaxing to build",
+            "text": "Described as a mindfulness-style activity that helps you unwind while you work toward the finished picture."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "layers",
+            "title": "Pattern and spatial practice",
+            "text": "Spotting shapes, matching colors and planning the next move keeps your mind busy."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "gift",
+            "title": "Gift-ready box",
+            "text": "Arrives in an attractive color box, suited to birthdays, holidays and other occasions."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Precise die-cut pieces",
+            "text": "Paper pieces are cut for smooth interlocking with minimal dust."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "background-1",
+        "specs_heading": "Puzzle specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Product type",
+            "value": "Flat jigsaw puzzle"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Piece count",
+            "value": "1,000 pieces"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Paper"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Difficulty",
+            "value": "Intermediate to high (adult-oriented)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Color box"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Estimated assembly time",
+            "value": "About 5 hours (varies by skill)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "14+"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1,000 puzzle pieces, 1 reference poster, 1 box"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Assembly time depends on your experience, so treat 5 hours as a rough guide."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "The artwork is chosen with the Color option on this page."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Design themes listed by the manufacturer include scenery, famous paintings, anime-style art and seasonal designs."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "inverse",
+        "faq_heading": "Puzzle questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Find the picture you want to build",
+        "cta_text": "Pick a design from the Color option, then add the puzzle to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your design"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How many pieces are in the box?",
+            "answer": "<p>Each puzzle has 1,000 pieces.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is there a picture to work from?",
+            "answer": "<p>Yes. The packing list includes 1 reference poster.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How long does it take to finish?",
+            "answer": "<p>The manufacturer estimates about 5 hours, and it varies with your experience.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it for?",
+            "answer": "<p>It is described as adult-oriented and suitable for ages 14 and up.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

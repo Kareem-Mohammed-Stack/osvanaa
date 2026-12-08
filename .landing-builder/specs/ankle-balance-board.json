@@ -1,0 +1,250 @@
+{
+  "handle": "ankle-balance-board",
+  "suffix": "lp-ankle-balance-board",
+  "badge": "Ankle and lower-leg training",
+  "benefits": [
+    [
+      "target",
+      "Trains ankle and lower-leg strength"
+    ],
+    [
+      "move",
+      "Challenges balance and coordination"
+    ],
+    [
+      "layers",
+      "Anti-skid surface, rubber feet"
+    ],
+    [
+      "clock",
+      "Made for everyday balance practice"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "scheme-c8c05c75-1914-4148-9446-95aa92ade006",
+        "eyebrow": "Balance training",
+        "heading": "Everyday balance practice for ankles and lower legs",
+        "text": "The Ankle Balance Board supports ankle and lower-leg training and encourages stable, controlled movement.",
+        "cta_label": "See the price",
+        "product_image_index": 0,
+        "image_alt": "Two-piece wooden balance board with black grip pads on a teal display stand"
+      }
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "background-1",
+        "eyebrow": "How it works",
+        "heading": "Step on and let your ankles do the work",
+        "text": "Standing on the board challenges balance and coordination. The photos show the foot tilting on the platform as the board moves under it.",
+        "cta_label": "Order yours",
+        "product_image_index": 1,
+        "image_alt": "Bare foot on a wooden balance board with arrows showing the ankle tilting side to side"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Supports ankle and lower-leg training"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Challenges balance and coordination"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Encourages controlled movement"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "rows",
+        "columns": "2",
+        "color_scheme": "accent-2",
+        "eyebrow": "On the board",
+        "heading": "Built around a steady footing",
+        "text": "Details printed on the product photos."
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "layers",
+            "title": "Anti-skid surface",
+            "text": "The photos label a non-slip top surface."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Heavy-duty wood",
+            "text": "The photos label a heavy-duty wood build."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "grip",
+            "title": "Premium Velcro",
+            "text": "The photos show Velcro joining the two pieces."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "move",
+            "title": "Anti-slip rubber feet",
+            "text": "Rubber feet for stability during workouts."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "square",
+        "color_scheme": "inverse",
+        "eyebrow": "Everyday use",
+        "heading": "Balance practice in your own space",
+        "text": "The board is designed for everyday balance practice. Photos show it used standing on one foot at home.",
+        "cta_label": "Add to your cart",
+        "product_image_index": 3,
+        "image_alt": "Woman standing on one leg with a foot on the balance board and an assembly sketch beside it"
+      }
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-1",
+        "specs_heading": "Balance board details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Safety and care"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Type",
+            "value": "Ankle balance board"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Build",
+            "value": "Wood with anti-skid surface and rubber feet"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Use",
+            "value": "Ankle and lower-leg training, everyday balance practice"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Package includes",
+            "value": "1 Ankle Balance Board"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Keep out of reach of small children when not in use."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "If you have an ankle injury or a health condition, check with your doctor or physical therapist before training."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Wipe clean with a soft, dry cloth."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "scheme-15ab6c1a-5144-4b7d-a402-482fa31b8c04",
+        "faq_heading": "Balance board questions",
+        "cta_scheme": "background-2",
+        "cta_heading": "Add steady practice to your day",
+        "cta_text": "Ankle and lower-leg training in a board you can keep at home.",
+        "show_price": true,
+        "price_prefix": "",
+        "cta_label": "Add to cart"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it for?",
+            "answer": "<p>Ankle and lower-leg training and everyday balance practice.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>The product photos label heavy-duty wood with an anti-skid surface and rubber feet.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is it safe if I have an injury?",
+            "answer": "<p>Check with your doctor or physical therapist first.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How do I clean it?",
+            "answer": "<p>Wipe clean with a soft, dry cloth.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

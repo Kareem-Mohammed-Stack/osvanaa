@@ -1,0 +1,266 @@
+{
+  "handle": "christmas-themed-squishy-dumplings-fidget-toys-stress-relief-slow-rising-bun-squeeze-balls-for-adults-kids-holiday-gift",
+  "suffix": "lp-christmas-themed-squishy-dumplings-fidget-toys-stress-rel",
+  "badge": "5 holiday styles · no small parts",
+  "benefits": [
+    [
+      "sparkles",
+      "5 styles: Santa, reindeer, snowman"
+    ],
+    [
+      "hand",
+      "Soft TPR with a slow-rising squish"
+    ],
+    [
+      "gift",
+      "Holiday gift and desk decoration"
+    ],
+    [
+      "shield",
+      "No small parts, for ages 14+"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "centered",
+        "color_scheme": "accent-2",
+        "eyebrow": "Holiday squeeze toy",
+        "heading": "A squishy Santa, reindeer or snowman for your holiday desk",
+        "text": "These festive dumpling and bun shapes are made from soft TPR with a satisfying squeeze. Pick one of five styles, A to E, for gifting, collecting or decorating.",
+        "cta_label": "Choose your style",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 0,
+        "image_alt": "Santa-hat dumpling squishy toy under a black lid on a gold tray, surrounded by tiny Christmas decorations"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "5",
+            "label": "styles, A to E"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "14+",
+            "label": "recommended age"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "tall",
+        "color_scheme": "background-1",
+        "eyebrow": "The reindeer style",
+        "heading": "Characters you can squeeze and display",
+        "text": "The product photos show the toys as dome-shaped squishies with painted faces: a Santa, a snowman, a reindeer with a red nose, a peppermint swirl and a smiling gingerbread-style bun.",
+        "cta_label": "Choose your style",
+        "product_image_index": 2,
+        "image_alt": "Reindeer squishy toy with antlers and red nose on a black and gold tray with a black lid above it"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Festive dumpling and bun shapes"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Soft TPR, elastic and easy to clean"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Sold as a single bare item, no packaging"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "background-1",
+        "specs_heading": "Squishy details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "TPR (thermoplastic rubber)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Shape",
+            "value": "Geometric, dumpling and bun styles"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "14 years and older"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Style options",
+            "value": "A, B, C, D, E"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "None (bare item)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Small parts",
+            "value": "Does not contain small parts"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 squishy toy"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "This toy ships without retail packaging."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Pick your style in the Color option."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "solid",
+        "columns": "2",
+        "color_scheme": "inverse",
+        "eyebrow": "Good to know",
+        "heading": "Built for squeezing again and again"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Tactile stress relief",
+            "text": "The soft TPR gives a satisfying squishy texture for fidgeting."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "No small parts",
+            "text": "The manufacturer states it has no small parts and lists it for ages 14 and up."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "recycle",
+            "title": "Durable material",
+            "text": "TPR is described as elastic, long-lasting and easy to clean."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "gift",
+            "title": "Collect the set",
+            "text": "Five designs, A to E, suit different tastes and collectors."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Squishy questions",
+        "cta_scheme": "scheme-black",
+        "cta_heading": "Add some squish to your season",
+        "cta_text": "Choose a style and add it to your cart.",
+        "show_price": true,
+        "cta_label": "Choose your style"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>TPR (thermoplastic rubber).</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Is there packaging?",
+            "answer": "<p>The listing says the item has no packaging.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it for?",
+            "answer": "<p>It is listed for ages 14 and older.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How many styles are there?",
+            "answer": "<p>Five styles, labeled A to E.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

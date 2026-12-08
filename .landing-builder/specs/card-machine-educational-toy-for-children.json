@@ -1,0 +1,357 @@
+{
+  "handle": "card-machine-educational-toy-for-children",
+  "suffix": "lp-card-machine-educational-toy-for-children",
+  "badge": "Spanish + English audio · 112 cards",
+  "benefits": [
+    [
+      "volume",
+      "Spanish and English audio"
+    ],
+    [
+      "layers",
+      "112 cards, 224 audio contents"
+    ],
+    [
+      "battery",
+      "Rechargeable, USB cable included"
+    ],
+    [
+      "smile",
+      "Made for ages 4 to 6"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "accent-2",
+        "eyebrow": "Talking flash card reader",
+        "heading": "Slide in a card, hear the word in two languages",
+        "text": "Each card shows a picture and the machine says the word in Spanish and English. Choose a cat, bear or dino reader in blue or pink, with 112 cards ready to use.",
+        "cta_label": "Choose your style",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 3,
+        "image_alt": "Pink and blue card readers with a bus card and a dog card inserted"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "112",
+            "label": "cards included"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "224",
+            "label": "audio contents"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "4-6",
+            "label": "recommended age"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-steps",
+      "settings": {
+        "layout": "timeline",
+        "color_scheme": "background-1",
+        "eyebrow": "How it works",
+        "heading": "Four steps for children to use on their own"
+      },
+      "blocks": [
+        {
+          "type": "step",
+          "settings": {
+            "title": "Switch it on",
+            "text": "Slide the ON/OFF switch to turn the device on."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Insert a card",
+            "text": "Insert a card with the barcode toward the bottom. Flip it over to learn another word."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Repeat or adjust",
+            "text": "Press Repeat to hear the word again. The volume button adjusts a 5-level volume."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "title": "Recharge",
+            "text": "The product image shows a built-in 300mAh rechargeable battery rated for about 5 hours of working time."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "cards",
+        "columns": "3",
+        "color_scheme": "inverse",
+        "eyebrow": "Inside the box",
+        "heading": "More than a card reader"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "volume",
+            "title": "Bilingual audio",
+            "text": "Spanish and English audio supports learning two languages side by side."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Touch response",
+            "text": "Touch response gives immediate audio feedback as children play."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "layers",
+            "title": "112 cards",
+            "text": "Cards cover animals, colors, numbers and everyday objects, with 224 audio contents in all."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkles",
+            "title": "Recording and music",
+            "text": "Recording, MP3 playback and music modes extend play beyond reading cards."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Rounded, durable ABS",
+            "text": "ABS plastic with rounded edges and animal shapes designed for ages 4 to 6."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "battery",
+            "title": "Wireless play",
+            "text": "A built-in lithium battery means no frequent battery replacements."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "right",
+        "media_style": "framed",
+        "color_scheme": "background-1",
+        "eyebrow": "Drawing board combo",
+        "heading": "Cards on one side, a drawing board on the other",
+        "text": "The Bear Drawing Board Combo pairs the reader with a drawing board, so children can listen to a word and then draw it.",
+        "cta_label": "Choose your style",
+        "product_image_index": 11,
+        "image_alt": "Pink card reader with a colorful drawing board and four stacks of flash cards"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Seven body styles listed by the manufacturer"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Blue, pink or green color options"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Color box packaging"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "split",
+        "color_scheme": "background-1",
+        "specs_heading": "Card machine specifications",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Product type",
+            "value": "Early education card reader / story machine"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "ABS plastic"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Power",
+            "value": "Rechargeable lithium battery"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Memory",
+            "value": "Below 2GB"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Cards",
+            "value": "112 cards"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Audio contents",
+            "value": "224"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Languages",
+            "value": "Spanish and English"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Functions",
+            "value": "Recording, music, MP3 playback, touch response"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Recommended age",
+            "value": "4-6 years"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Color box"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 learning machine, 112 cards, 1 USB charging cable, 1 user manual"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Available styles include cat, bear, dinosaur, rabbit and a drawing board combo."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Choose your color in the Color option on this page."
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "background-1",
+        "faq_heading": "Parent questions",
+        "cta_scheme": "accent-1",
+        "cta_heading": "Start with the first card",
+        "cta_text": "Pick a style and color, then add the card machine to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose your style"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Which languages does it speak?",
+            "answer": "<p>Spanish and English.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How many cards come with it?",
+            "answer": "<p>112 educational cards with 224 audio contents.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How is it charged?",
+            "answer": "<p>It has a built-in rechargeable lithium battery and the box includes a USB charging cable.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What age is it designed for?",
+            "answer": "<p>The manufacturer lists children aged 4 to 6.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

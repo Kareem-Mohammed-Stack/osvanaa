@@ -1,0 +1,267 @@
+{
+  "handle": "color-changing-sensory-slime-toy",
+  "suffix": "lp-color-changing-sensory-slime-toy",
+  "badge": "15 color blends · 60 g tin",
+  "benefits": [
+    [
+      "sparkles",
+      "15 two-tone color blends"
+    ],
+    [
+      "droplet",
+      "Stretchy non-Newtonian texture"
+    ],
+    [
+      "hand",
+      "Soft sensory play in a 7 cm tin"
+    ],
+    [
+      "recycle",
+      "Expanding starch, listed as non-toxic"
+    ]
+  ],
+  "sections": [
+    {
+      "type": "petovaa-pl-hero",
+      "settings": {
+        "layout": "reverse",
+        "color_scheme": "scheme-black",
+        "eyebrow": "Liquid glass slime",
+        "heading": "Two colors that swirl together as you play",
+        "text": "This color-changing slime comes in a small tin and shifts through blended colors as you stretch and fold it. Choose from 15 mixes, from Blue Ocean to Pink Cherry Blossom Glow.",
+        "cta_label": "Choose a color mix",
+        "note": "Specifications are provided by the manufacturer.",
+        "product_image_index": 2,
+        "image_alt": "Eight open aluminum tins of glossy slime in blue, pink, yellow, green and orange color blends"
+      },
+      "blocks": [
+        {
+          "type": "stat",
+          "settings": {
+            "value": "15",
+            "label": "color mixes"
+          }
+        },
+        {
+          "type": "stat",
+          "settings": {
+            "value": "60 g",
+            "label": "per tin (±5 g)"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-specs",
+      "settings": {
+        "layout": "stacked",
+        "color_scheme": "background-1",
+        "specs_heading": "Slime details",
+        "footnote": "Specifications are provided by the manufacturer.",
+        "notes_heading": "Good to know"
+      },
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Material",
+            "value": "Expanding starch"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Product type",
+            "value": "Crystal clay / liquid glass slime"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Weight",
+            "value": "60 g ± 5"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Diameter",
+            "value": "7 cm tin"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Packaging",
+            "value": "Windowed aluminum can (per product photos)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Suggested age",
+            "value": "Three and above (per product photos)"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box",
+            "value": "1 slime toy"
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "Choose your color mix in the Specifications option."
+          }
+        },
+        {
+          "type": "note",
+          "settings": {
+            "text": "The listing text and a product photo give different age guidance, so use the three-and-above note on the photo."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-features",
+      "settings": {
+        "style": "rows",
+        "columns": "2",
+        "color_scheme": "background-1",
+        "eyebrow": "What it does",
+        "heading": "Visual, bouncy and easy to hold"
+      },
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkles",
+            "title": "Color-changing look",
+            "text": "Dynamic color shifts give the slime a visual appeal of its own."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "droplet",
+            "title": "Non-Newtonian behavior",
+            "text": "Described as a non-Newtonian fluid, so it flows slowly and responds when pressed."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "hand",
+            "title": "Sensory relief",
+            "text": "Provides tactile relaxation and sensory play."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "recycle",
+            "title": "Expanding starch",
+            "text": "Made from non-toxic expanding starch, according to the manufacturer."
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-image-text",
+      "settings": {
+        "image_position": "left",
+        "media_style": "framed",
+        "color_scheme": "scheme-64a2b88c-c634-4339-8359-e0e748086a7e",
+        "eyebrow": "Many colors",
+        "heading": "A handful of glossy blends to choose from",
+        "text": "Each blend sits in a windowed aluminum can, so you can see the colors before opening it. Options range from Golden Wave Kiss and Iridescent Mirror to Green Grape Peach.",
+        "cta_label": "Choose a color mix",
+        "product_image_index": 1,
+        "image_alt": "Six open tins of pastel liquid-glass slime on a marble surface"
+      },
+      "blocks": [
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Windowed aluminum can, 7 cm across"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "About 60 g (plus or minus 5 g) per tin"
+          }
+        },
+        {
+          "type": "bullet",
+          "settings": {
+            "text": "Product photo notes suit children aged three and above"
+          }
+        }
+      ]
+    },
+    {
+      "type": "petovaa-pl-faq-cta",
+      "settings": {
+        "faq_scheme": "accent-2",
+        "faq_heading": "Slime questions",
+        "cta_scheme": "inverse",
+        "cta_heading": "Pick your color mix",
+        "cta_text": "Choose one of the blends and add the slime to your cart.",
+        "show_price": true,
+        "price_prefix": "From",
+        "cta_label": "Choose a color mix"
+      },
+      "blocks": [
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How much slime is in a tin?",
+            "answer": "<p>About 60 g, plus or minus 5 g, according to the product photo.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "What is it made of?",
+            "answer": "<p>Expanding starch, listed by the manufacturer as non-toxic.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "Does the color really change?",
+            "answer": "<p>The listing describes a color-changing effect with dynamic color shifts as you play.</p>"
+          }
+        },
+        {
+          "type": "faq",
+          "settings": {
+            "question": "How many color mixes are there?",
+            "answer": "<p>The selector offers 15 mixes.</p>"
+          }
+        },
+        {
+          "type": "policies",
+          "settings": {
+            "question": "Shipping and returns",
+            "answer": "Delivery details are in our {shipping_policy}, and return conditions are in our {refund_policy}.",
+            "shipping_label": "shipping policy",
+            "refund_label": "refund policy"
+          }
+        }
+      ]
+    },
+    {
+      "type": "pl-ugc-videos",
+      "settings": {
+        "color_scheme": "background-1"
+      }
+    },
+    {
+      "from_default": "related-products"
+    }
+  ]
+}

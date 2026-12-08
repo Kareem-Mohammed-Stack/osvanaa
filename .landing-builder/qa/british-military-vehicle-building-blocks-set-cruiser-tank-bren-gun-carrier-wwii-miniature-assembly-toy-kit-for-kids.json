@@ -1,0 +1,96 @@
+{
+  "handle": "british-military-vehicle-building-blocks-set-cruiser-tank-bren-gun-carrier-wwii-miniature-assembly-toy-kit-for-kids",
+  "suffix": "lp-british-military-vehicle-building-blocks-set-cruiser-tank",
+  "url": "http://127.0.0.1:9292/products/british-military-vehicle-building-blocks-set-cruiser-tank-bren-gun-carrier-wwii-miniature-assembly-toy-kit-for-kids?view=lp-british-military-vehicle-building-blocks-set-cruiser-tank",
+  "at": "2026-12-06T12:45:11.223Z",
+  "pass": true,
+  "issues": [],
+  "viewports": {
+    "desktop": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "British Military Vehicle Building Blocks Set Cruiser Tank Bren Gun Carrier WWII Miniature Assembly Toy Kit for Kids",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          22,
+          34,
+          31,
+          26
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 8,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    },
+    "mobile": {
+      "liquidErrors": 0,
+      "preexistingLiquidErrors": [],
+      "title": "British Military Vehicle Building Blocks Set Cruiser Tank Bren Gun Carrier WWII Miniature Assembly Toy Kit for Kids",
+      "h1": 1,
+      "plSections": 6,
+      "benefits": 4,
+      "bbLists": 1,
+      "bbLayout": {
+        "oneColumn": true,
+        "iconSame": true,
+        "leftAligned": true,
+        "textLen": [
+          22,
+          34,
+          31,
+          26
+        ]
+      },
+      "ugcSections": 1,
+      "ugcRendered": 0,
+      "ugcHeight": 0,
+      "genericLabels": false,
+      "imgs": 2,
+      "brokenImgs": [],
+      "noAlt": 0,
+      "overflowX": 0,
+      "productLd": 1,
+      "invalidLd": 0,
+      "variantInputs": 8,
+      "atcPresent": true,
+      "atcDisabled": true,
+      "atcText": "Sold out",
+      "ctas": 3,
+      "canonicalOk": true,
+      "jsErrors": []
+    }
+  },
+  "ctaScroll": true,
+  "variantSwitch": {
+    "before": "45187271393358",
+    "after": "45187271622734",
+    "changed": true
+  },
+  "atc": "button disabled (storefront reports the variant sold out); real cart add not possible",
+  "atcPayload": {
+    "selected": "45187271622734",
+    "submitted": "45187271622734",
+    "requests": 1
+  }
+}

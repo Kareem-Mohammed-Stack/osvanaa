@@ -1,0 +1,98 @@
+{% doc %}
+  Collection card with full-bleed custom category imagery, overlay scrim, title, count, and action arrow.
+
+  @param {object} [card_collection] - Collection to render
+  @param {number} [index] - Card index for staggered decoration
+  @param {object} [card_image] - Optional image override from block settings
+
+  @example
+  {% render 'orca-collection-card', card_collection: collection, index: forloop.index %}
+{% enddoc %}
+
+{%- liquid
+  assign media = card_image
+  assign cutout_asset = blank
+
+  capture cutout_asset
+    render 'orca-cat-asset', handle: card_collection.handle, title: card_collection.title
+  endcapture
+  assign cutout_asset = cutout_asset | strip
+
+  if cutout_asset == blank
+    if media != blank
+      # explicitly provided card_image
+    else
+      assign fallback_index = index | default: 1 | modulo: 6
+      case fallback_index
+        when 1
+          assign cutout_asset = 'orca-cat-nutrition.jpg'
+        when 2
+          assign cutout_asset = 'orca-cat-kids.jpg'
+        when 3
+          assign cutout_asset = 'orca-cat-health.jpg'
+        when 4
+          assign cutout_asset = 'orca-cat-electronics.jpg'
+        when 5
+          assign cutout_asset = 'orca-cat-daily.jpg'
+        else
+          assign cutout_asset = 'orca-cat-cosmetics.jpg'
+      endcase
+    endif
+  endif
+
+  assign count = card_collection.all_products_count | default: 0
+  if card_collection.title != blank
+    assign title = card_collection.title
+  else
+    assign title = 'onboarding.collection_title' | t
+  endif
+-%}
+
+{%- if card_collection != blank and card_collection.url != blank -%}
+  <a href="{{ card_collection.url }}" class="orca-cat-card" aria-label="{{ title | escape }}">
+{%- else -%}
+  <div class="orca-cat-card orca-cat-card--placeholder" role="link" aria-disabled="true">
+{%- endif -%}
+  <div class="orca-cat-card__media-wrap">
+    {%- if cutout_asset != blank -%}
+      <img
+        class="orca-cat-card__image"
+        src="{{ cutout_asset | asset_url }}"
+        alt="{{ title | escape }}"
+        width="1024"
+        height="1024"
+        loading="lazy"
+        decoding="async"
+      >
+    {%- elsif media != blank -%}
+      {{
+        media
+        | image_url: width: 900
+        | image_tag:
+          class: 'orca-cat-card__image',
+          widths: '360, 540, 720, 900',
+          sizes: '(min-width: 990px) 33vw, (min-width: 750px) 50vw, 85vw',
+          loading: 'lazy',
+          alt: title
+      }}
+    {%- else -%}
+      <span class="orca-cat-card__image orca-cat-card__image--empty" aria-hidden="true"></span>
+    {%- endif -%}
+    <div class="orca-cat-card__overlay" aria-hidden="true"></div>
+  </div>
+  <div class="orca-cat-card__footer">
+    <div class="orca-cat-card__copy">
+      <span class="orca-cat-card__title">{{ title | escape }}</span>
+      {%- if card_collection != blank -%}
+        <span class="orca-cat-card__count">{{ 'sections.collection_list.product_count' | t: count: count }}</span>
+      {%- endif -%}
+    </div>
+    <span class="orca-cat-card__go" aria-hidden="true">
+      {% render 'orca-icon', icon: 'arrow-right' %}
+    </span>
+  </div>
+{%- if card_collection != blank and card_collection.url != blank -%}
+  </a>
+{%- else -%}
+  </div>
+{%- endif -%}
